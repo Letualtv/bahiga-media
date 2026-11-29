@@ -2110,7 +2110,19 @@
    ],
    "tipo": "historia",
    "media": "media/historia-bf-2.jpg",
-   "estado": "pendiente"
+   "estado": "publicada",
+   "resultado": {
+    "instagram": {
+     "id": "18121720445005678",
+     "permalink": "https://www.instagram.com/stories/bahiga.estudio/4040998864211881643",
+     "hora": "2026-11-29T09:30:42.040Z"
+    },
+    "facebook": {
+     "id": "1173960268499718",
+     "hora": "2026-11-29T09:30:47.229Z"
+    }
+   },
+   "intentos": 1
   },
   {
    "id": "1130-historia-bf-3",
