@@ -1,17 +1,17 @@
 {
- "generado": "2026-11-28T06:00:21.733Z",
+ "generado": "2026-11-29T06:00:20.706Z",
  "resumen_semana": {
   "publicaciones": 4,
   "nuevos_por_pieza": [
    {
     "enlace": "https://www.instagram.com/reel/DgQfRhrlTrl/",
     "compartidos_mas_guardados": 0,
-    "alcance": 10
+    "alcance": 16
    },
    {
     "enlace": "https://www.instagram.com/reel/DgLVsflgSiV/",
     "compartidos_mas_guardados": 0,
-    "alcance": 25
+    "alcance": 27
    },
    {
     "enlace": "https://www.instagram.com/p/DgIxBval4KI/",
@@ -21,7 +21,7 @@
    {
     "enlace": "https://www.instagram.com/p/DgGMSpYnbOI/",
     "compartidos_mas_guardados": 0,
-    "alcance": 16
+    "alcance": 17
    }
   ],
   "compartidos_mas_guardados_total": 0,
@@ -42,17 +42,17 @@
    "formato": "VIDEO",
    "enlace": "https://www.instagram.com/reel/DgQfRhrlTrl/",
    "texto": "¿Qué miramos en tu web? Cinco cosas, y hasta el 30 de noviembre es gratis:\n\ncuánto tarda, si se entiende en la primera p",
-   "likes": 1,
+   "likes": 3,
    "comentarios": 0,
    "metricas": {
-    "reach": 10,
-    "views": 23,
+    "reach": 16,
+    "views": 32,
     "saved": 0,
     "shares": 0,
     "comments": 0,
-    "likes": 1,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 5897
+    "likes": 3,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 5386
    }
   },
   {
@@ -65,14 +65,14 @@
    "likes": 1,
    "comentarios": 0,
    "metricas": {
-    "reach": 25,
-    "views": 37,
+    "reach": 27,
+    "views": 42,
     "saved": 0,
     "shares": 0,
     "comments": 0,
     "likes": 1,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 4840
+    "ig_reels_avg_watch_time": 4833
    }
   },
   {
@@ -86,7 +86,7 @@
    "comentarios": 0,
    "metricas": {
     "reach": 10,
-    "views": 39,
+    "views": 41,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
@@ -102,8 +102,8 @@
    "likes": 4,
    "comentarios": 0,
    "metricas": {
-    "reach": 16,
-    "views": 49,
+    "reach": 17,
+    "views": 51,
     "saved": 0,
     "shares": 0,
     "total_interactions": 4
@@ -661,18 +661,32 @@
  ],
  "instagram_historias_activas": [
   {
-   "fecha": "2026-11-27T17:00:37+0000",
+   "fecha": "2026-11-28T17:00:31+0000",
    "metricas": {
-    "error": "(#10) Not enough viewers for the media to show insights (10)"
+    "reach": 7,
+    "views": 8,
+    "replies": 0,
+    "navigation": 8,
+    "shares": 0
    }
   },
   {
-   "fecha": "2026-11-27T09:30:36+0000",
+   "fecha": "2026-11-28T09:40:31+0000",
    "metricas": {
     "reach": 9,
     "views": 11,
     "replies": 0,
-    "navigation": 10,
+    "navigation": 11,
+    "shares": 0
+   }
+  },
+  {
+   "fecha": "2026-11-28T09:30:34+0000",
+   "metricas": {
+    "reach": 11,
+    "views": 13,
+    "replies": 0,
+    "navigation": 12,
     "shares": 0
    }
   }
@@ -686,7 +700,7 @@
     "title": "Cuentas alcanzadas",
     "description": "Número de cuentas únicas que han visto tu contenido al menos una vez, incluidos los anuncios. El contenido incluye publicaciones, historias, reels, vídeos y vídeos en directo. El alcance es diferente de las impresiones, ya que estas pueden incluir varias visualizaciones del contenido por parte de las mismas cuentas. Esta métrica es una estimación y está en desarrollo.",
     "total_value": {
-     "value": 114
+     "value": 104
     }
    },
    {
@@ -696,7 +710,7 @@
     "title": "Visualizaciones",
     "description": "Número de veces que se ha reproducido o mostrado tu contenido, que incluye reels, publicaciones e historias.",
     "total_value": {
-     "value": 2526
+     "value": 2525
     }
    },
    {
@@ -716,7 +730,7 @@
     "title": "Interacciones con el contenido",
     "description": "Número total de interacciones con tus publicaciones, historias, reels, vídeos y vídeos en directo, incluidas las interacciones con el contenido promocionado.",
     "total_value": {
-     "value": 91
+     "value": 86
     }
    },
    {
@@ -726,7 +740,7 @@
     "title": "Visitas al perfil",
     "description": "Número de veces que se ha visitado tu perfil.",
     "total_value": {
-     "value": 76
+     "value": 74
     }
    },
    {
