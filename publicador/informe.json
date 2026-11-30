@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T19:05:18.285Z",
+ "generado": "2026-11-30T19:27:23.514Z",
  "resumen_semana": {
   "publicaciones": 4,
   "nuevos_por_pieza": [
@@ -46,7 +46,7 @@
    "comentarios": 0,
    "metricas": {
     "reach": 16,
-    "views": 32,
+    "views": 34,
     "saved": 0,
     "shares": 0,
     "comments": 0,
@@ -666,7 +666,7 @@
     "reach": 11,
     "views": 12,
     "replies": 0,
-    "navigation": 10,
+    "navigation": 11,
     "shares": 0
    }
   }
