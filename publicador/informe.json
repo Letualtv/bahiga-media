@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T06:00:26.486Z",
+ "generado": "2026-11-30T19:05:18.285Z",
  "resumen_semana": {
   "publicaciones": 4,
   "nuevos_por_pieza": [
@@ -136,8 +136,8 @@
    "likes": 4,
    "comentarios": 0,
    "metricas": {
-    "reach": 19,
-    "views": 57,
+    "reach": 20,
+    "views": 58,
     "saved": 0,
     "shares": 0,
     "total_interactions": 5
@@ -661,12 +661,12 @@
  ],
  "instagram_historias_activas": [
   {
-   "fecha": "2026-11-29T09:30:39+0000",
+   "fecha": "2026-11-30T09:30:40+0000",
    "metricas": {
-    "reach": 10,
-    "views": 18,
+    "reach": 11,
+    "views": 12,
     "replies": 0,
-    "navigation": 15,
+    "navigation": 10,
     "shares": 0
    }
   }
@@ -680,7 +680,7 @@
     "title": "Cuentas alcanzadas",
     "description": "Número de cuentas únicas que han visto tu contenido al menos una vez, incluidos los anuncios. El contenido incluye publicaciones, historias, reels, vídeos y vídeos en directo. El alcance es diferente de las impresiones, ya que estas pueden incluir varias visualizaciones del contenido por parte de las mismas cuentas. Esta métrica es una estimación y está en desarrollo.",
     "total_value": {
-     "value": 104
+     "value": 96
     }
    },
    {
@@ -690,7 +690,7 @@
     "title": "Visualizaciones",
     "description": "Número de veces que se ha reproducido o mostrado tu contenido, que incluye reels, publicaciones e historias.",
     "total_value": {
-     "value": 2485
+     "value": 2396
     }
    },
    {
@@ -710,7 +710,7 @@
     "title": "Interacciones con el contenido",
     "description": "Número total de interacciones con tus publicaciones, historias, reels, vídeos y vídeos en directo, incluidas las interacciones con el contenido promocionado.",
     "total_value": {
-     "value": 83
+     "value": 81
     }
    },
    {
@@ -720,7 +720,7 @@
     "title": "Visitas al perfil",
     "description": "Número de veces que se ha visitado tu perfil.",
     "total_value": {
-     "value": 74
+     "value": 72
     }
    },
    {
