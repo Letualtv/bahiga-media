@@ -1,12 +1,17 @@
 {
- "generado": "2026-11-30T19:27:23.514Z",
+ "generado": "2026-12-01T06:00:25.394Z",
  "resumen_semana": {
   "publicaciones": 4,
   "nuevos_por_pieza": [
    {
+    "enlace": "https://www.instagram.com/p/DgYNs02jnib/",
+    "compartidos_mas_guardados": 0,
+    "alcance": 4
+   },
+   {
     "enlace": "https://www.instagram.com/reel/DgQfRhrlTrl/",
     "compartidos_mas_guardados": 0,
-    "alcance": 16
+    "alcance": 17
    },
    {
     "enlace": "https://www.instagram.com/reel/DgLVsflgSiV/",
@@ -17,11 +22,6 @@
     "enlace": "https://www.instagram.com/p/DgIxBval4KI/",
     "compartidos_mas_guardados": 0,
     "alcance": 10
-   },
-   {
-    "enlace": "https://www.instagram.com/p/DgGMSpYnbOI/",
-    "compartidos_mas_guardados": 0,
-    "alcance": 17
    }
   ],
   "compartidos_mas_guardados_total": 0,
@@ -31,10 +31,27 @@
   "id": "17841430450985904",
   "followers_count": 58,
   "follows_count": 116,
-  "media_count": 35,
+  "media_count": 36,
   "username": "bahiga.estudio"
  },
  "instagram_publicaciones": [
+  {
+   "id": "18252068521311093",
+   "fecha": "2026-11-30T20:00:51+0000",
+   "tipo": "FEED",
+   "formato": "CAROUSEL_ALBUM",
+   "enlace": "https://www.instagram.com/p/DgYNs02jnib/",
+   "texto": "¿Sabes cuánta gente entra en tu web y cuántos acaban llamándote?\n\nLo normal es no saberlo. La web se entrega, se paga y ",
+   "likes": 0,
+   "comentarios": 0,
+   "metricas": {
+    "reach": 4,
+    "views": 17,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "18127423526068190",
    "fecha": "2026-11-27T20:00:56+0000",
@@ -45,14 +62,14 @@
    "likes": 3,
    "comentarios": 0,
    "metricas": {
-    "reach": 16,
+    "reach": 17,
     "views": 34,
     "saved": 0,
     "shares": 0,
     "comments": 0,
     "likes": 3,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 5957
+    "ig_reels_avg_watch_time": 6388
    }
   },
   {
@@ -119,8 +136,8 @@
    "likes": 4,
    "comentarios": 0,
    "metricas": {
-    "reach": 32,
-    "views": 73,
+    "reach": 33,
+    "views": 74,
     "saved": 0,
     "shares": 0,
     "total_interactions": 5
@@ -663,10 +680,10 @@
   {
    "fecha": "2026-11-30T09:30:40+0000",
    "metricas": {
-    "reach": 11,
-    "views": 12,
+    "reach": 13,
+    "views": 14,
     "replies": 0,
-    "navigation": 11,
+    "navigation": 13,
     "shares": 0
    }
   }
@@ -690,7 +707,7 @@
     "title": "Visualizaciones",
     "description": "Número de veces que se ha reproducido o mostrado tu contenido, que incluye reels, publicaciones e historias.",
     "total_value": {
-     "value": 2396
+     "value": 2421
     }
    },
    {
@@ -742,6 +759,14 @@
   "id": "1371169526080229"
  },
  "facebook_publicaciones": [
+  {
+   "fecha": "2026-11-30T20:01:02+0000",
+   "enlace": "https://www.facebook.com/122115932253501320/posts/122128344963501320",
+   "texto": "¿Sabes cuánta gente entra en tu web y cuántos acaban llamándote?\n\nLo normal es no saberlo. La web se entrega, se paga y ",
+   "reacciones": 0,
+   "comentarios": 0,
+   "compartidos": 0
+  },
   {
    "fecha": "2026-11-27T20:01:30+0000",
    "enlace": "https://www.facebook.com/reel/1487732573422105/",
@@ -971,14 +996,6 @@
    "enlace": "https://www.facebook.com/reel/905853799159672/",
    "texto": "",
    "reacciones": 2,
-   "comentarios": 0,
-   "compartidos": 0
-  },
-  {
-   "fecha": "2026-10-23T16:30:15+0000",
-   "enlace": "https://www.facebook.com/reel/1142810231594779/",
-   "texto": "¿Cuántos clientes te trajo tu web este mes?\n\nSi no lo sabes, ya tienes la respuesta. Una web tiene que cargar rápido en ",
-   "reacciones": 0,
    "comentarios": 0,
    "compartidos": 0
   }
