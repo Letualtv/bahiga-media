@@ -1389,7 +1389,20 @@
     "media/1202-mito-o-verdad-5.jpg"
    ],
    "texto": "«Con Instagram no necesito web.» ¿Mito o verdad?\n\nNuestro veredicto: verdad a medias. Instagram hace muy bien una parte, que es enseñar tu trabajo y hablar con quien ya te sigue. Lo que no hace es que te encuentre quien no te conoce: esa persona busca en Google, y ahí suelen salir antes las fichas y las webs.\n\nY hay otra cosa: la cuenta no es tuya. Si un día la bloquean o cambia el alcance, te quedas sin escaparate.\n\nInstagram enseña y la web recoge.\n\n¿Tú qué dices? Escribe MITO o VERDAD en comentarios y cuéntanos cómo te va solo con redes.\n\nEl perfil y la web del carrusel son ejemplos con un negocio inventado.\n\n#ComerciosDeCórdoba #Pymes #PáginaWeb #Instagram",
-   "estado": "pendiente"
+   "estado": "publicada",
+   "resultado": {
+    "instagram": {
+     "id": "18422554420086870",
+     "permalink": "https://www.instagram.com/p/DgdXUT-DQ0G/",
+     "hora": "2026-12-02T20:01:11.923Z"
+    },
+    "facebook": {
+     "id": "1371169526080229_122129103627501320",
+     "permalink": "https://www.facebook.com/1371169526080229_122129103627501320",
+     "hora": "2026-12-02T20:01:32.755Z"
+    }
+   },
+   "intentos": 1
   },
   {
    "id": "1204-reel-arreglo",
