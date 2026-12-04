@@ -1417,9 +1417,23 @@
    "portada_ms": 1000,
    "musica": {
     "buscar": "upbeat acoustic",
-    "volumen_video": 40
+    "volumen_video": 40,
+    "elegida": "Ocean Tide · Lyle Workman"
    },
-   "estado": "pendiente"
+   "estado": "publicada",
+   "resultado": {
+    "instagram": {
+     "id": "18142560373652288",
+     "permalink": "https://www.instagram.com/reel/Dgig1ukDPbH/",
+     "hora": "2026-12-04T20:00:55.372Z"
+    },
+    "facebook": {
+     "id": "1452344543232592",
+     "permalink": "https://www.facebook.com/reel/1452344543232592",
+     "hora": "2026-12-04T20:01:01.756Z"
+    }
+   },
+   "intentos": 1
   },
   {
    "id": "1207-cual-elegirias",
