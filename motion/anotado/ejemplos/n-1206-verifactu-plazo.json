@@ -1,0 +1,6 @@
+{ "id": "n-1206-verifactu-plazo", "etiqueta": "Aviso · Facturación", "titular": "Tienes hasta *octubre de 2028* para Verifactu", "fuente": "Agencia Tributaria",
+  "pantalla": { "tipo": "aviso", "app": "Programa de facturación", "titulo": "Nuevo plazo de adaptación", "texto": "Tu programa de facturación debe cumplir Verifactu antes del 6 de octubre de 2028.", "boton": "Ver detalles" },
+  "senales": ["Nuevo plazo", "Mismo requisito", "Pregunta a tu gestor"],
+  "que_pasa": "Hacienda amplía el plazo: el programa de facturación debe estar adaptado antes del 6 de octubre de 2028.",
+  "que_hacer": ["Apunta la fecha: 6 de octubre de 2028", "Pregunta a quien te da el programa si ya cumple", "Si facturas con Word o Excel, ve eligiendo uno que cumpla", "No hace falta cambiar nada esta semana"],
+  "cierre": "¿Sabes si tu *factura* ya cumple?", "cierre_sub": "Cuenta con Bahiga. Si vendes online, revisamos que tu tienda y tu facturación encajen.", "cta": "Comenta INFO" }

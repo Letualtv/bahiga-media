@@ -2400,6 +2400,51 @@
    "media": "media/linkedin/li-balance.jpg",
    "texto_linkedin": "En mayo me di de alta como autónomo. Ocho meses después, tres cosas que haría distinto si empezara hoy.\n\n1. Habría hablado antes con más negocios. Construí durante meses un SaaS de automatización que funcionaba, y lo archivé en octubre porque cada negocio necesitaba algo distinto. Esa base me sirve hoy para trabajar a medida.\n\n2. Habría enseñado en vez de explicar. Las quince webs de muestra han hecho más que cualquier presentación.\n\n3. Habría publicado menos y mejor. Tardé en entender que ocho publicaciones seguidas no llegan a más gente que una.\n\nPara 2027, lo mismo, pero con más negocios de Córdoba trabajando con Bahiga.\n\nGracias a quienes habéis leído, comentado o confiado este año. Felices fiestas.\n\n¿Qué harías distinto tú si empezaras hoy?\n\nAntonio Pulido · Desarrollador Web & IA · bahiga.es\n\n#Autonomos #Emprendimiento #BuildInPublic",
    "estado": "pendiente"
+  },
+  {
+   "id": "n-1206-verifactu-plazo",
+   "fecha": "2026-12-11T21:00:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado": "borrador",
+   "tipo": "carrusel",
+   "medios": [
+    "media/noticias/n-1206-verifactu-plazo-1.jpg",
+    "media/noticias/n-1206-verifactu-plazo-2.jpg",
+    "media/noticias/n-1206-verifactu-plazo-3.jpg",
+    "media/noticias/n-1206-verifactu-plazo-4.jpg"
+   ],
+   "texto": "Tienes hasta octubre de 2028 para adaptar tu facturación a Verifactu.\n\nQué pasa: Hacienda ha ampliado el plazo. Según la nota de la Agencia Tributaria, los obligados deberán tener adaptado su programa de facturación antes del 6 de octubre de 2028. El cambio viene del Real Decreto-ley 43/2026, de 24 de noviembre.\n\nA quién afecta: a cualquier comercio, autónomo o pyme que emita facturas con un programa informático, también a quien vende por internet.\n\nQué hacer: apunta la fecha, pregunta a quien te da el programa de facturación si ya cumple y, si ahora facturas con Word o Excel, ve eligiendo uno que cumpla. No hay que cambiar nada esta semana.\n\nGuárdalo y pásaselo a quien emita facturas en su negocio.\n\nComenta INFO y te ayudamos a que tu web, tu tienda y tu facturación encajen.\n\n#Verifactu #Facturación #Autónomos #ComerciosDeCórdoba"
+  },
+  {
+   "id": "n-1206-verifactu-plazo-historia",
+   "fecha": "2026-12-11T14:30:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado": "borrador",
+   "tipo": "historia",
+   "media": "media/noticias/n-1206-verifactu-plazo-historia-1.jpg"
+  },
+  {
+   "id": "n-1206-verifactu-plazo-li",
+   "fecha": "2026-12-07T08:30:00+01:00",
+   "redes": [
+    "linkedin"
+   ],
+   "estado": "borrador",
+   "tipo": "carrusel",
+   "medios": [
+    "media/noticias/n-1206-verifactu-plazo-1.jpg",
+    "media/noticias/n-1206-verifactu-plazo-2.jpg",
+    "media/noticias/n-1206-verifactu-plazo-3.jpg",
+    "media/noticias/n-1206-verifactu-plazo-4.jpg"
+   ],
+   "texto_linkedin": "Verifactu: la fecha límite pasa al 6 de octubre de 2028.\n\nLa Agencia Tributaria lo recoge en una nota del 25 de noviembre, a raíz del Real Decreto-ley 43/2026.\n\nLos obligados deberán tener adaptado su programa de facturación antes de esa fecha.\n\nPara un negocio pequeño significa que hay margen, pero no que el tema desaparezca. Quien factura con Word o Excel tendrá que pasar a un programa que cumpla, y conviene elegirlo con calma.\n\nLo que yo haría: apuntar la fecha, preguntar a quien da el programa si ya cumple y, en una tienda online, comprobar que la facturación y la tienda encajan.\n\n¿Sabes ya con qué programa vas a facturar en 2028?\n\nAntonio Pulido · Desarrollador Web & IA · bahiga.es\n\n#Verifactu #Pymes #Facturación",
+   "primer_comentario": "Nota informativa de la Agencia Tributaria sobre la ampliación del plazo de adaptación de los sistemas de facturación (25/11/2026): https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu/nota-informativa-ampliacion-plazo-adaptacion-facturacion.html"
   }
  ]
 }
