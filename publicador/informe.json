@@ -1,12 +1,12 @@
 {
- "generado": "2026-12-05T06:00:22.051Z",
+ "generado": "2026-12-06T06:00:25.444Z",
  "resumen_semana": {
   "publicaciones": 3,
   "nuevos_por_pieza": [
    {
     "enlace": "https://www.instagram.com/reel/Dgig1ukDPbH/",
     "compartidos_mas_guardados": 0,
-    "alcance": 10
+    "alcance": 13
    },
    {
     "enlace": "https://www.instagram.com/p/DgdXUT-DQ0G/",
@@ -40,14 +40,14 @@
    "likes": 0,
    "comentarios": 0,
    "metricas": {
-    "reach": 10,
-    "views": 16,
+    "reach": 13,
+    "views": 19,
     "saved": 0,
     "shares": 0,
     "comments": 0,
     "likes": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 4398
+    "ig_reels_avg_watch_time": 3654
    }
   },
   {
@@ -114,14 +114,14 @@
    "likes": 1,
    "comentarios": 0,
    "metricas": {
-    "reach": 28,
-    "views": 43,
+    "reach": 29,
+    "views": 45,
     "saved": 0,
     "shares": 0,
     "comments": 0,
     "likes": 1,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 4693
+    "ig_reels_avg_watch_time": 4948
    }
   },
   {
@@ -135,7 +135,7 @@
    "comentarios": 0,
    "metricas": {
     "reach": 11,
-    "views": 44,
+    "views": 47,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
@@ -151,8 +151,8 @@
    "likes": 4,
    "comentarios": 0,
    "metricas": {
-    "reach": 18,
-    "views": 57,
+    "reach": 19,
+    "views": 58,
     "saved": 0,
     "shares": 0,
     "total_interactions": 4
@@ -728,7 +728,7 @@
     "title": "Visualizaciones",
     "description": "Número de veces que se ha reproducido o mostrado tu contenido, que incluye reels, publicaciones e historias.",
     "total_value": {
-     "value": 2156
+     "value": 2060
     }
    },
    {
@@ -748,7 +748,7 @@
     "title": "Interacciones con el contenido",
     "description": "Número total de interacciones con tus publicaciones, historias, reels, vídeos y vídeos en directo, incluidas las interacciones con el contenido promocionado.",
     "total_value": {
-     "value": 64
+     "value": 62
     }
    },
    {
@@ -758,7 +758,7 @@
     "title": "Visitas al perfil",
     "description": "Número de veces que se ha visitado tu perfil.",
     "total_value": {
-     "value": 61
+     "value": 59
     }
    },
    {
