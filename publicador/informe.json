@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T06:00:34.599Z",
+ "generado": "2026-12-07T19:10:42.667Z",
  "resumen_semana": {
   "publicaciones": 3,
   "nuevos_por_pieza": [
@@ -728,7 +728,7 @@
     "title": "Visualizaciones",
     "description": "Número de veces que se ha reproducido o mostrado tu contenido, que incluye reels, publicaciones e historias.",
     "total_value": {
-     "value": 2008
+     "value": 1927
     }
    },
    {
@@ -748,7 +748,7 @@
     "title": "Interacciones con el contenido",
     "description": "Número total de interacciones con tus publicaciones, historias, reels, vídeos y vídeos en directo, incluidas las interacciones con el contenido promocionado.",
     "total_value": {
-     "value": 61
+     "value": 57
     }
    },
    {
