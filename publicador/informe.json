@@ -1,8 +1,13 @@
 {
- "generado": "2026-12-07T19:51:34.748Z",
+ "generado": "2026-12-08T06:00:26.519Z",
  "resumen_semana": {
   "publicaciones": 3,
   "nuevos_por_pieza": [
+   {
+    "enlace": "https://www.instagram.com/p/DgqPaT5j5Gl/",
+    "compartidos_mas_guardados": 0,
+    "alcance": 13
+   },
    {
     "enlace": "https://www.instagram.com/reel/Dgig1ukDPbH/",
     "compartidos_mas_guardados": 0,
@@ -12,11 +17,6 @@
     "enlace": "https://www.instagram.com/p/DgdXUT-DQ0G/",
     "compartidos_mas_guardados": 0,
     "alcance": 12
-   },
-   {
-    "enlace": "https://www.instagram.com/p/DgYNs02jnib/",
-    "compartidos_mas_guardados": 0,
-    "alcance": 15
    }
   ],
   "compartidos_mas_guardados_total": 0,
@@ -26,10 +26,27 @@
   "id": "17841430450985904",
   "followers_count": 58,
   "follows_count": 117,
-  "media_count": 38,
+  "media_count": 39,
   "username": "bahiga.estudio"
  },
  "instagram_publicaciones": [
+  {
+   "id": "17980018425171386",
+   "fecha": "2026-12-07T20:02:18+0000",
+   "tipo": "FEED",
+   "formato": "CAROUSEL_ALBUM",
+   "enlace": "https://www.instagram.com/p/DgqPaT5j5Gl/",
+   "texto": "¿Cuál elegirías?\n\nTres decisiones de la web de una barbería, cada una con dos opciones: la primera pantalla, cómo se pid",
+   "likes": 1,
+   "comentarios": 0,
+   "metricas": {
+    "reach": 13,
+    "views": 36,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1
+   }
+  },
   {
    "id": "18142560373652288",
    "fecha": "2026-12-04T20:00:49+0000",
@@ -728,7 +745,7 @@
     "title": "Visualizaciones",
     "description": "Número de veces que se ha reproducido o mostrado tu contenido, que incluye reels, publicaciones e historias.",
     "total_value": {
-     "value": 1927
+     "value": 1968
     }
    },
    {
@@ -748,7 +765,7 @@
     "title": "Interacciones con el contenido",
     "description": "Número total de interacciones con tus publicaciones, historias, reels, vídeos y vídeos en directo, incluidas las interacciones con el contenido promocionado.",
     "total_value": {
-     "value": 57
+     "value": 58
     }
    },
    {
@@ -780,6 +797,14 @@
   "id": "1371169526080229"
  },
  "facebook_publicaciones": [
+  {
+   "fecha": "2026-12-07T20:02:31+0000",
+   "enlace": "https://www.facebook.com/122115932253501320/posts/122130452019501320",
+   "texto": "¿Cuál elegirías?\n\nTres decisiones de la web de una barbería, cada una con dos opciones: la primera pantalla, cómo se pid",
+   "reacciones": 0,
+   "comentarios": 0,
+   "compartidos": 0
+  },
   {
    "fecha": "2026-12-04T20:01:14+0000",
    "enlace": "https://www.facebook.com/reel/1452344543232592/",
@@ -1008,14 +1033,6 @@
    "fecha": "2026-10-28T17:30:03+0000",
    "enlace": "https://www.facebook.com/122115932253501320/posts/122116940925501320",
    "texto": "El error que comete casi todo el mundo al pedir una web: empezar por el diseño.\n\nAntes van tres preguntas. Qué tiene que",
-   "reacciones": 0,
-   "comentarios": 0,
-   "compartidos": 0
-  },
-  {
-   "fecha": "2026-10-27T17:31:22+0000",
-   "enlace": "https://www.facebook.com/reel/4559966144277485/",
-   "texto": "Tu web nueva, cargando…\n\nDominio y correo, diseño a tu medida, textos que venden, pensada para el móvil y lista para Goo",
    "reacciones": 0,
    "comentarios": 0,
    "compartidos": 0
