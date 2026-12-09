@@ -1,17 +1,17 @@
 {
- "generado": "2026-12-08T06:00:26.519Z",
+ "generado": "2026-12-09T06:00:34.410Z",
  "resumen_semana": {
   "publicaciones": 3,
   "nuevos_por_pieza": [
    {
     "enlace": "https://www.instagram.com/p/DgqPaT5j5Gl/",
     "compartidos_mas_guardados": 0,
-    "alcance": 13
+    "alcance": 16
    },
    {
     "enlace": "https://www.instagram.com/reel/Dgig1ukDPbH/",
     "compartidos_mas_guardados": 0,
-    "alcance": 14
+    "alcance": 15
    },
    {
     "enlace": "https://www.instagram.com/p/DgdXUT-DQ0G/",
@@ -37,14 +37,14 @@
    "formato": "CAROUSEL_ALBUM",
    "enlace": "https://www.instagram.com/p/DgqPaT5j5Gl/",
    "texto": "¿Cuál elegirías?\n\nTres decisiones de la web de una barbería, cada una con dos opciones: la primera pantalla, cómo se pid",
-   "likes": 1,
+   "likes": 2,
    "comentarios": 0,
    "metricas": {
-    "reach": 13,
-    "views": 36,
+    "reach": 16,
+    "views": 49,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 1
+    "total_interactions": 2
    }
   },
   {
@@ -57,14 +57,14 @@
    "likes": 0,
    "comentarios": 0,
    "metricas": {
-    "reach": 14,
-    "views": 20,
+    "reach": 15,
+    "views": 21,
     "saved": 0,
     "shares": 0,
     "comments": 0,
     "likes": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 3444
+    "ig_reels_avg_watch_time": 3275
    }
   },
   {
@@ -94,8 +94,8 @@
    "likes": 0,
    "comentarios": 0,
    "metricas": {
-    "reach": 15,
-    "views": 45,
+    "reach": 16,
+    "views": 46,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
@@ -735,7 +735,7 @@
     "title": "Cuentas alcanzadas",
     "description": "Número de cuentas únicas que han visto tu contenido al menos una vez, incluidos los anuncios. El contenido incluye publicaciones, historias, reels, vídeos y vídeos en directo. El alcance es diferente de las impresiones, ya que estas pueden incluir varias visualizaciones del contenido por parte de las mismas cuentas. Esta métrica es una estimación y está en desarrollo.",
     "total_value": {
-     "value": 91
+     "value": 88
     }
    },
    {
@@ -745,7 +745,7 @@
     "title": "Visualizaciones",
     "description": "Número de veces que se ha reproducido o mostrado tu contenido, que incluye reels, publicaciones e historias.",
     "total_value": {
-     "value": 1968
+     "value": 1932
     }
    },
    {
@@ -755,7 +755,7 @@
     "title": "Cuentas con interacciones",
     "description": "Número de cuentas que han interactuado con tu contenido, incluido el de los anuncios. El contenido incluye publicaciones, historias, reels, vídeos y vídeos en directo. Las interacciones pueden incluir acciones, como Me gusta, comentarios, respuestas o veces que se ha guardado o compartido el contenido. Estas métricas son una estimación y están en desarrollo.",
     "total_value": {
-     "value": 13
+     "value": 12
     }
    },
    {
@@ -765,7 +765,7 @@
     "title": "Interacciones con el contenido",
     "description": "Número total de interacciones con tus publicaciones, historias, reels, vídeos y vídeos en directo, incluidas las interacciones con el contenido promocionado.",
     "total_value": {
-     "value": 58
+     "value": 55
     }
    },
    {
