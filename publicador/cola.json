@@ -2376,8 +2376,16 @@
    "tipo": "documento",
    "media": "media/linkedin/cual-elegirias.pdf",
    "texto_linkedin": "Tres decisiones que tomo en casi todas las webs de negocio local: qué se ve en la primera pantalla, cómo se pide cita y cómo es el menú.\n\nEn el carrusel están las dos opciones de cada una, sobre la web de una barbería inventada. Yo me quedo con B, B y B, y en la penúltima página explico por qué.\n\nNo hay respuesta única. Depende del negocio y de quién entra.\n\n¿Cuáles elegirías tú? Escribe tus tres letras en comentarios.\n\nAntonio Pulido · Desarrollador Web & IA · bahiga.es\n\n#DesarrolloWeb #UX #pymes",
-   "estado": "pendiente",
-   "titulo_documento": "¿Cuál elegirías?"
+   "estado": "publicada",
+   "titulo_documento": "¿Cuál elegirías?",
+   "resultado": {
+    "linkedin": {
+     "id": "urn:li:ugcPost:7536693776665432064",
+     "permalink": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536693776665432064/",
+     "hora": "2026-12-10T07:30:21.584Z"
+    }
+   },
+   "intentos": 1
   },
   {
    "id": "1214-li-antes-despues",
