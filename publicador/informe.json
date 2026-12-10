@@ -1,22 +1,22 @@
 {
- "generado": "2026-12-09T06:00:34.410Z",
+ "generado": "2026-12-10T06:00:26.094Z",
  "resumen_semana": {
   "publicaciones": 3,
   "nuevos_por_pieza": [
    {
+    "enlace": "https://www.instagram.com/p/DgvY_U7l-Kw/",
+    "compartidos_mas_guardados": 0,
+    "alcance": 6
+   },
+   {
     "enlace": "https://www.instagram.com/p/DgqPaT5j5Gl/",
     "compartidos_mas_guardados": 0,
-    "alcance": 16
+    "alcance": 17
    },
    {
     "enlace": "https://www.instagram.com/reel/Dgig1ukDPbH/",
     "compartidos_mas_guardados": 0,
     "alcance": 15
-   },
-   {
-    "enlace": "https://www.instagram.com/p/DgdXUT-DQ0G/",
-    "compartidos_mas_guardados": 0,
-    "alcance": 12
    }
   ],
   "compartidos_mas_guardados_total": 0,
@@ -26,10 +26,27 @@
   "id": "17841430450985904",
   "followers_count": 58,
   "follows_count": 117,
-  "media_count": 39,
+  "media_count": 40,
   "username": "bahiga.estudio"
  },
  "instagram_publicaciones": [
+  {
+   "id": "18100534715690651",
+   "fecha": "2026-12-09T20:02:12+0000",
+   "tipo": "FEED",
+   "formato": "CAROUSEL_ALBUM",
+   "enlace": "https://www.instagram.com/p/DgvY_U7l-Kw/",
+   "texto": "La misma clínica, dos webs.\n\nEn la primera entras y no sabes qué hacen: ocho opciones de menú, ningún teléfono y un «Hor",
+   "likes": 0,
+   "comentarios": 0,
+   "metricas": {
+    "reach": 6,
+    "views": 26,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "17980018425171386",
    "fecha": "2026-12-07T20:02:18+0000",
@@ -40,8 +57,8 @@
    "likes": 2,
    "comentarios": 0,
    "metricas": {
-    "reach": 16,
-    "views": 49,
+    "reach": 17,
+    "views": 54,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2
@@ -95,7 +112,7 @@
    "comentarios": 0,
    "metricas": {
     "reach": 16,
-    "views": 46,
+    "views": 47,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
@@ -735,7 +752,7 @@
     "title": "Cuentas alcanzadas",
     "description": "Número de cuentas únicas que han visto tu contenido al menos una vez, incluidos los anuncios. El contenido incluye publicaciones, historias, reels, vídeos y vídeos en directo. El alcance es diferente de las impresiones, ya que estas pueden incluir varias visualizaciones del contenido por parte de las mismas cuentas. Esta métrica es una estimación y está en desarrollo.",
     "total_value": {
-     "value": 88
+     "value": 87
     }
    },
    {
@@ -745,7 +762,7 @@
     "title": "Visualizaciones",
     "description": "Número de veces que se ha reproducido o mostrado tu contenido, que incluye reels, publicaciones e historias.",
     "total_value": {
-     "value": 1932
+     "value": 1831
     }
    },
    {
@@ -797,6 +814,14 @@
   "id": "1371169526080229"
  },
  "facebook_publicaciones": [
+  {
+   "fecha": "2026-12-09T20:02:26+0000",
+   "enlace": "https://www.facebook.com/122115932253501320/posts/122131089447501320",
+   "texto": "La misma clínica, dos webs.\n\nEn la primera entras y no sabes qué hacen: ocho opciones de menú, ningún teléfono y un «Hor",
+   "reacciones": 0,
+   "comentarios": 0,
+   "compartidos": 0
+  },
   {
    "fecha": "2026-12-07T20:02:31+0000",
    "enlace": "https://www.facebook.com/122115932253501320/posts/122130452019501320",
@@ -1025,14 +1050,6 @@
    "fecha": "2026-10-28T20:01:59+0000",
    "enlace": "https://www.facebook.com/122115932253501320/posts/122117003079501320",
    "texto": "Un contacto te pide que votes por una niña en un concurso de baile y acabas con tu WhatsApp en manos de otra persona.\n\nQ",
-   "reacciones": 0,
-   "comentarios": 0,
-   "compartidos": 0
-  },
-  {
-   "fecha": "2026-10-28T17:30:03+0000",
-   "enlace": "https://www.facebook.com/122115932253501320/posts/122116940925501320",
-   "texto": "El error que comete casi todo el mundo al pedir una web: empezar por el diseño.\n\nAntes van tres preguntas. Qué tiene que",
    "reacciones": 0,
    "comentarios": 0,
    "compartidos": 0
