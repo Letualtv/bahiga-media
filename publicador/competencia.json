@@ -1,67 +1,72 @@
 {
- "generado": "2026-12-10T06:00:28.069Z",
+ "generado": "2026-12-11T06:00:29.247Z",
  "cuentas": {
   "marcosrazzetti": {
    "nombre": "Marcos Razzetti",
    "bio": "→ Hago 600k/mes \n→ Escalé +403 negocios a 10-300k que hicieron +370M\n👇🏼Toca para que escalemos el tuyo",
-   "seguidores": 1090321,
-   "publicaciones": 3640,
+   "seguidores": 1091333,
+   "publicaciones": 3645,
    "publicaciones_7d": 30,
    "publicaciones_30d": 30,
-   "likes_medios": 36,
-   "comentarios_medios": 18,
+   "likes_medios": 110,
+   "comentarios_medios": 25,
    "por_tipo": {
     "Reel": {
-     "n": 23,
-     "likes": 17,
-     "comentarios": 4
+     "n": 22,
+     "likes": 18,
+     "comentarios": 12
+    },
+    "Imagen": {
+     "n": 1,
+     "likes": 2147,
+     "comentarios": 16
     },
     "Carrusel": {
      "n": 7,
-     "likes": 99,
-     "comentarios": 62
+     "likes": 107,
+     "comentarios": 70
     }
    },
    "mejores": [
     {
+     "fecha": "2026-12-10",
+     "tipo": "Imagen",
+     "likes": 2147,
+     "comentarios": 16,
+     "texto": "",
+     "enlace": "https://www.instagram.com/p/Dgx9PMZT9Fa/"
+    },
+    {
      "fecha": "2026-12-07",
      "tipo": "Carrusel",
-     "likes": 341,
-     "comentarios": 261,
+     "likes": 392,
+     "comentarios": 307,
      "texto": "Comenta 👉🏻 PERFIL",
      "enlace": "https://www.instagram.com/p/DgqL-G1iCdy/"
     },
     {
+     "fecha": "2026-12-08",
+     "tipo": "Reel",
+     "likes": 44,
+     "comentarios": 188,
+     "texto": "Comenta 👉🏻 FUNNEL",
+     "enlace": "https://www.instagram.com/reel/DgtBzDbhUC5/"
+    },
+    {
      "fecha": "2026-12-06",
      "tipo": "Carrusel",
-     "likes": 106,
-     "comentarios": 66,
+     "likes": 115,
+     "comentarios": 72,
      "texto": "Comenta 👉🏻 VIDEOS",
      "enlace": "https://www.instagram.com/p/DgnnHuiFrse/"
     },
     {
      "fecha": "2026-12-04",
      "tipo": "Carrusel",
-     "likes": 59,
-     "comentarios": 56,
+     "likes": 62,
+     "comentarios": 64,
      "texto": "Comenta 👉🏻 SKILL",
      "enlace": "https://www.instagram.com/p/DgidhKfDTNq/"
-    },
-    {
-     "fecha": "2026-12-05",
-     "tipo": "Carrusel",
-     "likes": 106,
-     "comentarios": 4,
-     "texto": "Comenta 👉🏻 CLIENTE",
-     "enlace": "https://www.instagram.com/p/DglCUb8jnL4/"
-    },
-    {
-     "fecha": "2026-12-03",
-     "tipo": "Carrusel",
-     "likes": 39,
-     "comentarios": 19,
-     "texto": "Comenta 👉🏻 AGENTE",
-     "enlace": "https://www.instagram.com/p/Dgf40i_COsO/"
     }
    ],
    "historial": [
@@ -244,35 +249,54 @@
     {
      "fecha": "2026-12-10",
      "seguidores": 1090321
+    },
+    {
+     "fecha": "2026-12-11",
+     "seguidores": 1091333
     }
    ]
   },
   "julioiero": {
    "nombre": "Julioiero",
    "bio": "🧠 Le ayudo a tu empresa a tener más clientes de los que puedan atender\n🗽 Envíame un mensaje con \"Contacto2\" \n🎙️ @escueladenegociospodcast",
-   "seguidores": 485040,
-   "publicaciones": 2161,
-   "publicaciones_7d": 13,
+   "seguidores": 485191,
+   "publicaciones": 2165,
+   "publicaciones_7d": 16,
    "publicaciones_30d": 30,
-   "likes_medios": 3750,
-   "comentarios_medios": 18,
+   "likes_medios": 3641,
+   "comentarios_medios": 17,
    "por_tipo": {
-    "Reel": {
-     "n": 18,
-     "likes": 4642,
-     "comentarios": 23
-    },
     "Carrusel": {
      "n": 12,
-     "likes": 2411,
+     "likes": 2100,
      "comentarios": 11
+    },
+    "Reel": {
+     "n": 18,
+     "likes": 4668,
+     "comentarios": 22
     }
    },
    "mejores": [
     {
+     "fecha": "2026-12-11",
+     "tipo": "Carrusel",
+     "likes": 197,
+     "comentarios": 0,
+     "texto": "Puse mis ocho años elecciones de marketing en este carrusel…\n\n#vendas #emprendimiento #vendermas #negocio",
+     "enlace": "https://www.instagram.com/p/DgykSlfDLmr/"
+    },
+    {
+     "fecha": "2026-12-10",
+     "tipo": "Reel",
+     "comentarios": 1,
+     "texto": "Cómo entneder a las personas en menos de 2 minutos...\n.\n.\n.\n.\n#marketingpsychology #emprendimiento #vendermas #negocios",
+     "enlace": "https://www.instagram.com/reel/DgyQa3nlj5x/"
+    },
+    {
      "fecha": "2026-12-04",
      "tipo": "Reel",
-     "likes": 45581,
+     "likes": 46748,
      "comentarios": 72,
      "texto": "¿Por qué Bruno Mars se preocupa tanto por caerle bien a los mexicanos? 🤔\n.\n.\n.\n#brunomars #negocios #vendermas",
      "enlace": "https://www.instagram.com/reel/Dgi3cVZB4G5/"
@@ -280,34 +304,18 @@
     {
      "fecha": "2026-12-05",
      "tipo": "Reel",
-     "likes": 25762,
-     "comentarios": 176,
+     "likes": 26263,
+     "comentarios": 178,
      "texto": "Pareja paga 24 mil por ir a ver a Bruno Mars 😶‍🌫️\n.\n.\n.\n#brunomars #negocios #estrategias #vendermas",
      "enlace": "https://www.instagram.com/reel/DgkmquGBRvs/"
     },
     {
      "fecha": "2026-12-02",
      "tipo": "Carrusel",
-     "likes": 12670,
+     "likes": 12739,
      "comentarios": 85,
      "texto": "\"Pregúntate con quién te gustaría pasar el último día de tu vida, y luego, reúnete con ellos tan seguido como puedas\"\n–Warren Buffett 🖤\n.\n.\n #warrenbuffet #neg",
      "enlace": "https://www.instagram.com/p/Dgcght5gAfl/"
-    },
-    {
-     "fecha": "2026-11-29",
-     "tipo": "Carrusel",
-     "likes": 4676,
-     "comentarios": 16,
-     "texto": "Que rápido pasa el tiempo 🥹🤯\n.\n.\n.",
-     "enlace": "https://www.instagram.com/p/DgVccf5DU_X/"
-    },
-    {
-     "fecha": "2026-11-27",
-     "tipo": "Carrusel",
-     "likes": 4131,
-     "comentarios": 6,
-     "texto": "Sígueme para más contenido 😎\n.\n.\n.\n #Marketing #brandingtips #negocios",
-     "enlace": "https://www.instagram.com/p/DgQk2IalGca/"
     }
    ],
    "historial": [
@@ -490,6 +498,10 @@
     {
      "fecha": "2026-12-10",
      "seguidores": 485040
+    },
+    {
+     "fecha": "2026-12-11",
+     "seguidores": 485191
     }
    ]
   }
