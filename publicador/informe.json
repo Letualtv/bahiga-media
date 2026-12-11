@@ -1,17 +1,17 @@
 {
- "generado": "2026-12-10T06:00:26.094Z",
+ "generado": "2026-12-11T06:00:28.620Z",
  "resumen_semana": {
   "publicaciones": 3,
   "nuevos_por_pieza": [
    {
     "enlace": "https://www.instagram.com/p/DgvY_U7l-Kw/",
     "compartidos_mas_guardados": 0,
-    "alcance": 6
+    "alcance": 7
    },
    {
     "enlace": "https://www.instagram.com/p/DgqPaT5j5Gl/",
     "compartidos_mas_guardados": 0,
-    "alcance": 17
+    "alcance": 18
    },
    {
     "enlace": "https://www.instagram.com/reel/Dgig1ukDPbH/",
@@ -37,14 +37,14 @@
    "formato": "CAROUSEL_ALBUM",
    "enlace": "https://www.instagram.com/p/DgvY_U7l-Kw/",
    "texto": "La misma clínica, dos webs.\n\nEn la primera entras y no sabes qué hacen: ocho opciones de menú, ningún teléfono y un «Hor",
-   "likes": 0,
+   "likes": 1,
    "comentarios": 0,
    "metricas": {
-    "reach": 6,
-    "views": 26,
+    "reach": 7,
+    "views": 27,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 0
+    "total_interactions": 1
    }
   },
   {
@@ -57,8 +57,8 @@
    "likes": 2,
    "comentarios": 0,
    "metricas": {
-    "reach": 17,
-    "views": 54,
+    "reach": 18,
+    "views": 55,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2
@@ -752,7 +752,7 @@
     "title": "Cuentas alcanzadas",
     "description": "Número de cuentas únicas que han visto tu contenido al menos una vez, incluidos los anuncios. El contenido incluye publicaciones, historias, reels, vídeos y vídeos en directo. El alcance es diferente de las impresiones, ya que estas pueden incluir varias visualizaciones del contenido por parte de las mismas cuentas. Esta métrica es una estimación y está en desarrollo.",
     "total_value": {
-     "value": 87
+     "value": 85
     }
    },
    {
@@ -762,7 +762,7 @@
     "title": "Visualizaciones",
     "description": "Número de veces que se ha reproducido o mostrado tu contenido, que incluye reels, publicaciones e historias.",
     "total_value": {
-     "value": 1831
+     "value": 1728
     }
    },
    {
@@ -782,7 +782,7 @@
     "title": "Interacciones con el contenido",
     "description": "Número total de interacciones con tus publicaciones, historias, reels, vídeos y vídeos en directo, incluidas las interacciones con el contenido promocionado.",
     "total_value": {
-     "value": 55
+     "value": 54
     }
    },
    {
@@ -809,8 +809,8 @@
  },
  "facebook_pagina": {
   "name": "bahiga.es",
-  "followers_count": 3,
-  "fan_count": 3,
+  "followers_count": 4,
+  "fan_count": 4,
   "id": "1371169526080229"
  },
  "facebook_publicaciones": [
