@@ -1,22 +1,17 @@
 {
- "generado": "2026-12-11T06:00:28.620Z",
+ "generado": "2026-12-12T06:00:25.621Z",
  "resumen_semana": {
-  "publicaciones": 3,
+  "publicaciones": 2,
   "nuevos_por_pieza": [
    {
     "enlace": "https://www.instagram.com/p/DgvY_U7l-Kw/",
     "compartidos_mas_guardados": 0,
-    "alcance": 7
+    "alcance": 8
    },
    {
     "enlace": "https://www.instagram.com/p/DgqPaT5j5Gl/",
     "compartidos_mas_guardados": 0,
-    "alcance": 18
-   },
-   {
-    "enlace": "https://www.instagram.com/reel/Dgig1ukDPbH/",
-    "compartidos_mas_guardados": 0,
-    "alcance": 15
+    "alcance": 19
    }
   ],
   "compartidos_mas_guardados_total": 0,
@@ -25,7 +20,7 @@
  "instagram_cuenta": {
   "id": "17841430450985904",
   "followers_count": 58,
-  "follows_count": 117,
+  "follows_count": 120,
   "media_count": 40,
   "username": "bahiga.estudio"
  },
@@ -40,8 +35,8 @@
    "likes": 1,
    "comentarios": 0,
    "metricas": {
-    "reach": 7,
-    "views": 27,
+    "reach": 8,
+    "views": 28,
     "saved": 0,
     "shares": 0,
     "total_interactions": 1
@@ -57,8 +52,8 @@
    "likes": 2,
    "comentarios": 0,
    "metricas": {
-    "reach": 18,
-    "views": 55,
+    "reach": 19,
+    "views": 59,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2
@@ -128,14 +123,14 @@
    "likes": 3,
    "comentarios": 0,
    "metricas": {
-    "reach": 17,
-    "views": 34,
+    "reach": 18,
+    "views": 35,
     "saved": 0,
     "shares": 0,
     "comments": 0,
     "likes": 3,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 6388
+    "ig_reels_avg_watch_time": 6168
    }
   },
   {
@@ -762,7 +757,7 @@
     "title": "Visualizaciones",
     "description": "Número de veces que se ha reproducido o mostrado tu contenido, que incluye reels, publicaciones e historias.",
     "total_value": {
-     "value": 1728
+     "value": 1692
     }
    },
    {
@@ -782,7 +777,7 @@
     "title": "Interacciones con el contenido",
     "description": "Número total de interacciones con tus publicaciones, historias, reels, vídeos y vídeos en directo, incluidas las interacciones con el contenido promocionado.",
     "total_value": {
-     "value": 54
+     "value": 48
     }
    },
    {
@@ -809,8 +804,8 @@
  },
  "facebook_pagina": {
   "name": "bahiga.es",
-  "followers_count": 4,
-  "fan_count": 4,
+  "followers_count": 6,
+  "fan_count": 6,
   "id": "1371169526080229"
  },
  "facebook_publicaciones": [
