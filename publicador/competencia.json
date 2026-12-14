@@ -1,29 +1,29 @@
 {
- "generado": "2026-12-13T06:00:25.843Z",
+ "generado": "2026-12-14T06:00:26.601Z",
  "cuentas": {
   "marcosrazzetti": {
    "nombre": "Marcos Razzetti",
    "bio": "→ Hago 600k/mes \n→ Escalé +403 negocios a 10-300k que hicieron +370M\n👇🏼Toca para que escalemos el tuyo",
-   "seguidores": 1092967,
-   "publicaciones": 3654,
+   "seguidores": 1093693,
+   "publicaciones": 3657,
    "publicaciones_7d": 30,
    "publicaciones_30d": 30,
-   "likes_medios": 431,
-   "comentarios_medios": 35,
+   "likes_medios": 462,
+   "comentarios_medios": 37,
    "por_tipo": {
-    "Reel": {
-     "n": 23,
-     "likes": 23,
-     "comentarios": 14
-    },
     "Carrusel": {
-     "n": 6,
-     "likes": 116,
-     "comentarios": 112
+     "n": 7,
+     "likes": 109,
+     "comentarios": 109
+    },
+    "Reel": {
+     "n": 22,
+     "likes": 27,
+     "comentarios": 14
     },
     "Imagen": {
      "n": 1,
-     "likes": 11705,
+     "likes": 12498,
      "comentarios": 50
     }
    },
@@ -31,7 +31,7 @@
     {
      "fecha": "2026-12-10",
      "tipo": "Imagen",
-     "likes": 11705,
+     "likes": 12498,
      "comentarios": 50,
      "texto": "",
      "enlace": "https://www.instagram.com/p/Dgx9PMZT9Fa/"
@@ -39,34 +39,34 @@
     {
      "fecha": "2026-12-07",
      "tipo": "Carrusel",
-     "likes": 454,
-     "comentarios": 365,
+     "likes": 475,
+     "comentarios": 399,
      "texto": "Comenta 👉🏻 PERFIL",
      "enlace": "https://www.instagram.com/p/DgqL-G1iCdy/"
     },
     {
      "fecha": "2026-12-11",
      "tipo": "Carrusel",
-     "likes": 140,
-     "comentarios": 217,
+     "likes": 163,
+     "comentarios": 237,
      "texto": "Comenta 👉🏻 CLAUDE",
      "enlace": "https://www.instagram.com/p/Dg0fF-rDsPU/"
     },
     {
      "fecha": "2026-12-08",
      "tipo": "Reel",
-     "likes": 48,
-     "comentarios": 186,
+     "likes": 49,
+     "comentarios": 190,
      "texto": "Comenta 👉🏻 FUNNEL",
      "enlace": "https://www.instagram.com/reel/DgtBzDbhUC5/"
     },
     {
-     "fecha": "2026-12-09",
+     "fecha": "2026-12-12",
      "tipo": "Carrusel",
-     "likes": 39,
-     "comentarios": 39,
+     "likes": 31,
+     "comentarios": 59,
      "texto": "Comenta 👉🏻 CEREBRO",
-     "enlace": "https://www.instagram.com/p/DgvVjUOlu8d/"
+     "enlace": "https://www.instagram.com/p/Dg3D6_CCvH2/"
     }
    ],
    "historial": [
@@ -261,51 +261,55 @@
     {
      "fecha": "2026-12-13",
      "seguidores": 1092967
+    },
+    {
+     "fecha": "2026-12-14",
+     "seguidores": 1093693
     }
    ]
   },
   "julioiero": {
    "nombre": "Julioiero",
    "bio": "🧠 Le ayudo a tu empresa a tener más clientes de los que puedan atender\n🗽 Envíame un mensaje con \"Contacto2\" \n🎙️ @escueladenegociospodcast",
-   "seguidores": 485719,
-   "publicaciones": 2170,
-   "publicaciones_7d": 18,
+   "seguidores": 486035,
+   "publicaciones": 2172,
+   "publicaciones_7d": 20,
    "publicaciones_30d": 30,
-   "likes_medios": 3650,
-   "comentarios_medios": 20,
+   "likes_medios": 3806,
+   "comentarios_medios": 24,
    "por_tipo": {
     "Carrusel": {
      "n": 10,
-     "likes": 2009,
-     "comentarios": 17
+     "likes": 2229,
+     "comentarios": 25
     },
     "Reel": {
      "n": 20,
-     "likes": 4470,
-     "comentarios": 21
+     "likes": 4594,
+     "comentarios": 23
     }
    },
    "mejores": [
     {
      "fecha": "2026-12-04",
      "tipo": "Reel",
-     "likes": 48841,
-     "comentarios": 74,
+     "likes": 50182,
+     "comentarios": 76,
      "texto": "¿Por qué Bruno Mars se preocupa tanto por caerle bien a los mexicanos? 🤔\n.\n.\n.\n#brunomars #negocios #vendermas",
      "enlace": "https://www.instagram.com/reel/Dgi3cVZB4G5/"
     },
     {
      "fecha": "2026-12-05",
      "tipo": "Reel",
-     "likes": 26769,
-     "comentarios": 187,
+     "likes": 27035,
+     "comentarios": 189,
      "texto": "Pareja paga 24 mil por ir a ver a Bruno Mars 😶‍🌫️\n.\n.\n.\n#brunomars #negocios #estrategias #vendermas",
      "enlace": "https://www.instagram.com/reel/DgkmquGBRvs/"
     },
     {
      "fecha": "2026-12-02",
      "tipo": "Carrusel",
-     "likes": 12842,
+     "likes": 12895,
      "comentarios": 86,
      "texto": "\"Pregúntate con quién te gustaría pasar el último día de tu vida, y luego, reúnete con ellos tan seguido como puedas\"\n–Warren Buffett 🖤\n.\n.\n #warrenbuffet #neg",
      "enlace": "https://www.instagram.com/p/Dgcght5gAfl/"
@@ -313,15 +317,15 @@
     {
      "fecha": "2026-12-05",
      "tipo": "Reel",
-     "likes": 4052,
-     "comentarios": 85,
+     "likes": 4109,
+     "comentarios": 86,
      "texto": "Fui a hacer negocios al concierto de Bruno Mars 😎\n.\n.\n.\n.\n#brunomars #vendermas #negocios",
      "enlace": "https://www.instagram.com/reel/Dgi_vkFy_pF/"
     },
     {
      "fecha": "2026-12-08",
      "tipo": "Reel",
-     "likes": 3726,
+     "likes": 3896,
      "comentarios": 12,
      "texto": "Bruno Mars traicionó a sus padres…\n.\n.\n.\n #brunomrs #mindset #familia",
      "enlace": "https://www.instagram.com/reel/Dgqy4W5Cm6A/"
@@ -519,6 +523,10 @@
     {
      "fecha": "2026-12-13",
      "seguidores": 485719
+    },
+    {
+     "fecha": "2026-12-14",
+     "seguidores": 486035
     }
    ]
   }
