@@ -2416,7 +2416,15 @@
    "tipo": "foto",
    "media": "media/linkedin/li-ausencia.jpg",
    "texto_linkedin": "Del 24 al 27 de diciembre muchos negocios cierran. Los mensajes de WhatsApp siguen llegando.\n\nQuien escribe y no recibe nada en dos días, pregunta en otro sitio. Quien recibe «cerramos hasta el domingo, te contestamos el lunes 28», espera.\n\nWhatsApp Business lo trae de serie: Herramientas para la empresa, Mensaje de ausencia. Escribes el texto y lo programas con un horario personalizado, para que se active solo esos días y se apague solo.\n\nTres cosas que tiene que decir: cuándo cierras, cuándo contestas y qué hacer si es urgente.\n\n¿Lo tienes ya programado?\n\nAntonio Pulido · Desarrollador Web & IA · bahiga.es\n\n#WhatsAppBusiness #comerciolocal #pymes",
-   "estado": "pendiente"
+   "estado": "publicada",
+   "resultado": {
+    "linkedin": {
+     "id": "urn:li:share:7538505742677348352",
+     "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7538505742677348352/",
+     "hora": "2026-12-15T07:30:27.975Z"
+    }
+   },
+   "intentos": 1
   },
   {
    "id": "1216-li-resenas",
