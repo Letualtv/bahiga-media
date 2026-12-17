@@ -1,14 +1,8 @@
 {
- "generado": "2026-12-16T06:00:32.632Z",
+ "generado": "2026-12-17T06:00:24.840Z",
  "resumen_semana": {
-  "publicaciones": 1,
-  "nuevos_por_pieza": [
-   {
-    "enlace": "https://www.instagram.com/p/DgvY_U7l-Kw/",
-    "compartidos_mas_guardados": 0,
-    "alcance": 10
-   }
-  ],
+  "publicaciones": 0,
+  "nuevos_por_pieza": [],
   "compartidos_mas_guardados_total": 0,
   "comentarios_con_palabra_clave": 0
  },
@@ -85,7 +79,7 @@
    "comentarios": 0,
    "metricas": {
     "reach": 13,
-    "views": 42,
+    "views": 44,
     "saved": 0,
     "shares": 0,
     "total_interactions": 1
@@ -742,7 +736,7 @@
     "title": "Cuentas alcanzadas",
     "description": "Número de cuentas únicas que han visto tu contenido al menos una vez, incluidos los anuncios. El contenido incluye publicaciones, historias, reels, vídeos y vídeos en directo. El alcance es diferente de las impresiones, ya que estas pueden incluir varias visualizaciones del contenido por parte de las mismas cuentas. Esta métrica es una estimación y está en desarrollo.",
     "total_value": {
-     "value": 72
+     "value": 68
     }
    },
    {
@@ -752,7 +746,7 @@
     "title": "Visualizaciones",
     "description": "Número de veces que se ha reproducido o mostrado tu contenido, que incluye reels, publicaciones e historias.",
     "total_value": {
-     "value": 1527
+     "value": 1411
     }
    },
    {
@@ -762,7 +756,7 @@
     "title": "Cuentas con interacciones",
     "description": "Número de cuentas que han interactuado con tu contenido, incluido el de los anuncios. El contenido incluye publicaciones, historias, reels, vídeos y vídeos en directo. Las interacciones pueden incluir acciones, como Me gusta, comentarios, respuestas o veces que se ha guardado o compartido el contenido. Estas métricas son una estimación y están en desarrollo.",
     "total_value": {
-     "value": 9
+     "value": 8
     }
    },
    {
@@ -772,7 +766,7 @@
     "title": "Interacciones con el contenido",
     "description": "Número total de interacciones con tus publicaciones, historias, reels, vídeos y vídeos en directo, incluidas las interacciones con el contenido promocionado.",
     "total_value": {
-     "value": 36
+     "value": 32
     }
    },
    {
@@ -782,7 +776,7 @@
     "title": "Visitas al perfil",
     "description": "Número de veces que se ha visitado tu perfil.",
     "total_value": {
-     "value": 38
+     "value": 27
     }
    },
    {
@@ -792,7 +786,7 @@
     "title": "Toques en el enlace al sitio web",
     "description": "Número de veces que se ha tocado el enlace a tu sitio web.",
     "total_value": {
-     "value": 9
+     "value": 4
     }
    }
   ]
