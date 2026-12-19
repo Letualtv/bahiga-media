@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T06:00:27.451Z",
+ "generado": "2026-12-19T06:00:35.146Z",
  "resumen_semana": {
   "publicaciones": 0,
   "nuevos_por_pieza": [],
@@ -736,7 +736,7 @@
     "title": "Cuentas alcanzadas",
     "description": "Número de cuentas únicas que han visto tu contenido al menos una vez, incluidos los anuncios. El contenido incluye publicaciones, historias, reels, vídeos y vídeos en directo. El alcance es diferente de las impresiones, ya que estas pueden incluir varias visualizaciones del contenido por parte de las mismas cuentas. Esta métrica es una estimación y está en desarrollo.",
     "total_value": {
-     "value": 64
+     "value": 61
     }
    },
    {
@@ -746,7 +746,7 @@
     "title": "Visualizaciones",
     "description": "Número de veces que se ha reproducido o mostrado tu contenido, que incluye reels, publicaciones e historias.",
     "total_value": {
-     "value": 1323
+     "value": 1196
     }
    },
    {
@@ -766,7 +766,7 @@
     "title": "Interacciones con el contenido",
     "description": "Número total de interacciones con tus publicaciones, historias, reels, vídeos y vídeos en directo, incluidas las interacciones con el contenido promocionado.",
     "total_value": {
-     "value": 31
+     "value": 28
     }
    },
    {
@@ -776,7 +776,7 @@
     "title": "Visitas al perfil",
     "description": "Número de veces que se ha visitado tu perfil.",
     "total_value": {
-     "value": 25
+     "value": 20
     }
    },
    {
@@ -786,7 +786,7 @@
     "title": "Toques en el enlace al sitio web",
     "description": "Número de veces que se ha tocado el enlace a tu sitio web.",
     "total_value": {
-     "value": 4
+     "value": 3
     }
    }
   ]
