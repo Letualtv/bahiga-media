@@ -2763,10 +2763,10 @@
     "instagram",
     "facebook"
    ],
-   "estado": "borrador",
+   "estado": "pendiente",
    "tipo": "historia",
    "media": "media/historias/1224-felices-fiestas.jpg",
-   "nota": "Nueva versión con foto de Priego (21/12). Pendiente de que Antonio la apruebe."
+   "aprobada": "Antonio, 21/12/2026 (versión con foto de Priego)"
   },
   {
    "id": "1226-historia-fotos",
@@ -2799,10 +2799,10 @@
     "instagram",
     "facebook"
    ],
-   "estado": "borrador",
+   "estado": "pendiente",
    "tipo": "historia",
    "media": "media/historias/1231-feliz-2027.jpg",
-   "nota": "Nueva versión con foto de Priego (21/12). Pendiente de que Antonio la apruebe."
+   "aprobada": "Antonio, 21/12/2026 (versión con foto de Priego)"
   },
   {
    "id": "0102-historia-desde-390",
@@ -2823,10 +2823,10 @@
     "instagram",
     "facebook"
    ],
-   "estado": "borrador",
+   "estado": "pendiente",
    "tipo": "historia",
    "media": "media/historias/0106-reyes.jpg",
-   "nota": "Nueva versión con foto de Priego (21/12). Pendiente de que Antonio la apruebe."
+   "aprobada": "Antonio, 21/12/2026 (versión con foto de Priego)"
   },
   {
    "id": "0107-historia-panadera-rebajas",
@@ -3333,10 +3333,10 @@
     "instagram",
     "facebook"
    ],
-   "estado": "borrador",
+   "estado": "pendiente",
    "tipo": "historia",
    "media": "media/historias/1227-desde-priego.jpg",
-   "nota": "Nueva (21/12), con foto de Priego. Pendiente de aprobar."
+   "aprobada": "Antonio, 21/12/2026 (versión con foto de Priego)"
   }
  ]
 }
