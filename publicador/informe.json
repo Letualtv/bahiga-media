@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T06:00:31.758Z",
+ "generado": "2026-12-21T06:00:45.741Z",
  "resumen_semana": {
   "publicaciones": 0,
   "nuevos_por_pieza": [],
@@ -736,7 +736,7 @@
     "title": "Cuentas alcanzadas",
     "description": "Número de cuentas únicas que han visto tu contenido al menos una vez, incluidos los anuncios. El contenido incluye publicaciones, historias, reels, vídeos y vídeos en directo. El alcance es diferente de las impresiones, ya que estas pueden incluir varias visualizaciones del contenido por parte de las mismas cuentas. Esta métrica es una estimación y está en desarrollo.",
     "total_value": {
-     "value": 57
+     "value": 55
     }
    },
    {
@@ -746,7 +746,7 @@
     "title": "Visualizaciones",
     "description": "Número de veces que se ha reproducido o mostrado tu contenido, que incluye reels, publicaciones e historias.",
     "total_value": {
-     "value": 1085
+     "value": 1009
     }
    },
    {
@@ -776,7 +776,7 @@
     "title": "Visitas al perfil",
     "description": "Número de veces que se ha visitado tu perfil.",
     "total_value": {
-     "value": 20
+     "value": 17
     }
    },
    {
