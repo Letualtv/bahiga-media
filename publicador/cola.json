@@ -2538,7 +2538,8 @@
     "media/1223-antes-de-cerrar-7.jpg"
    ],
    "texto": "Antes de cerrar el año, cinco cosas que revisar en tu web. Se miran en diez minutos.\n\n1. El horario de festivos en tu ficha de Google.\n2. Que se pueda llamar con un toque.\n3. Los precios de 2027.\n4. Fotos de este año.\n5. Cuándo se hizo la última copia de seguridad.\n\nLos negocios del carrusel son ejemplos inventados.\n\nGuárdalo para enero. Y si alguna no sabes cambiarla, escribe WEB en comentarios y te digo cómo.\n\n#ComerciosDeCórdoba #PáginaWeb #Pymes",
-   "estado": "borrador"
+   "estado": "pendiente",
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
   },
   {
    "id": "1224-reel-panadera-navidad",
@@ -2750,9 +2751,10 @@
     "instagram",
     "facebook"
    ],
-   "estado": "borrador",
+   "estado": "pendiente",
    "tipo": "historia",
-   "media": "media/historias/1222-horario-navidad.jpg"
+   "media": "media/historias/1222-horario-navidad.jpg",
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
   },
   {
    "id": "1224-historia-felices-fiestas",
@@ -2761,9 +2763,10 @@
     "instagram",
     "facebook"
    ],
-   "estado": "borrador",
+   "estado": "pendiente",
    "tipo": "historia",
-   "media": "media/historias/1224-felices-fiestas.jpg"
+   "media": "media/historias/1224-felices-fiestas.jpg",
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
   },
   {
    "id": "1226-historia-fotos",
@@ -2772,9 +2775,10 @@
     "instagram",
     "facebook"
    ],
-   "estado": "borrador",
+   "estado": "pendiente",
    "tipo": "historia",
-   "media": "media/historias/1226-fotos.jpg"
+   "media": "media/historias/1226-fotos.jpg",
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
   },
   {
    "id": "1229-historia-precios-2027",
@@ -2783,9 +2787,10 @@
     "instagram",
     "facebook"
    ],
-   "estado": "borrador",
+   "estado": "pendiente",
    "tipo": "historia",
-   "media": "media/historias/1229-precios-2027.jpg"
+   "media": "media/historias/1229-precios-2027.jpg",
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
   },
   {
    "id": "1231-historia-feliz-2027",
@@ -2794,9 +2799,10 @@
     "instagram",
     "facebook"
    ],
-   "estado": "borrador",
+   "estado": "pendiente",
    "tipo": "historia",
-   "media": "media/historias/1231-feliz-2027.jpg"
+   "media": "media/historias/1231-feliz-2027.jpg",
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
   },
   {
    "id": "0102-historia-desde-390",
@@ -2817,9 +2823,10 @@
     "instagram",
     "facebook"
    ],
-   "estado": "borrador",
+   "estado": "pendiente",
    "tipo": "historia",
-   "media": "media/historias/0106-reyes.jpg"
+   "media": "media/historias/0106-reyes.jpg",
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
   },
   {
    "id": "0107-historia-panadera-rebajas",
@@ -2840,9 +2847,10 @@
     "instagram",
     "facebook"
    ],
-   "estado": "borrador",
+   "estado": "pendiente",
    "tipo": "historia",
-   "media": "media/historias/0109-resenas.jpg"
+   "media": "media/historias/0109-resenas.jpg",
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
   },
   {
    "id": "0112-historia-boton-llamar",
@@ -2851,9 +2859,10 @@
     "instagram",
     "facebook"
    ],
-   "estado": "borrador",
+   "estado": "pendiente",
    "tipo": "historia",
-   "media": "media/historias/0112-boton-llamar.jpg"
+   "media": "media/historias/0112-boton-llamar.jpg",
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
   },
   {
    "id": "0114-historia-llamada-google",
@@ -2862,9 +2871,10 @@
     "instagram",
     "facebook"
    ],
-   "estado": "borrador",
+   "estado": "pendiente",
    "tipo": "historia",
-   "media": "media/historias/0114-llamada-google.jpg"
+   "media": "media/historias/0114-llamada-google.jpg",
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
   },
   {
    "id": "0116-historia-muestra-taller",
@@ -2873,9 +2883,10 @@
     "instagram",
     "facebook"
    ],
-   "estado": "borrador",
+   "estado": "pendiente",
    "tipo": "historia",
-   "media": "media/historias/0116-muestra-taller.jpg"
+   "media": "media/historias/0116-muestra-taller.jpg",
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
   },
   {
    "id": "0119-historia-copia-fuera",
@@ -2884,9 +2895,10 @@
     "instagram",
     "facebook"
    ],
-   "estado": "borrador",
+   "estado": "pendiente",
    "tipo": "historia",
-   "media": "media/historias/0119-copia-fuera.jpg"
+   "media": "media/historias/0119-copia-fuera.jpg",
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
   },
   {
    "id": "0121-historia-panadera-resena",
@@ -2907,9 +2919,10 @@
     "instagram",
     "facebook"
    ],
-   "estado": "borrador",
+   "estado": "pendiente",
    "tipo": "historia",
-   "media": "media/historias/0123-muestras.jpg"
+   "media": "media/historias/0123-muestras.jpg",
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
   },
   {
    "id": "1223-historia-whatsapp-fiestas",
@@ -2918,9 +2931,10 @@
     "instagram",
     "facebook"
    ],
-   "estado": "borrador",
+   "estado": "pendiente",
    "tipo": "historia",
-   "media": "media/historias/1223-whatsapp-fiestas.jpg"
+   "media": "media/historias/1223-whatsapp-fiestas.jpg",
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
   },
   {
    "id": "1228-historia-cuenta-llamadas",
@@ -2929,9 +2943,10 @@
     "instagram",
     "facebook"
    ],
-   "estado": "borrador",
+   "estado": "pendiente",
    "tipo": "historia",
-   "media": "media/historias/1228-cuenta-llamadas.jpg"
+   "media": "media/historias/1228-cuenta-llamadas.jpg",
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
   },
   {
    "id": "1230-historia-resumen-ia",
@@ -2940,9 +2955,10 @@
     "instagram",
     "facebook"
    ],
-   "estado": "borrador",
+   "estado": "pendiente",
    "tipo": "historia",
-   "media": "media/historias/1230-resumen-ia.jpg"
+   "media": "media/historias/1230-resumen-ia.jpg",
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
   },
   {
    "id": "0102-historia-200-llamadas",
@@ -2951,9 +2967,10 @@
     "instagram",
     "facebook"
    ],
-   "estado": "borrador",
+   "estado": "pendiente",
    "tipo": "historia",
-   "media": "media/historias/0102-200-llamadas.jpg"
+   "media": "media/historias/0102-200-llamadas.jpg",
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
   },
   {
    "id": "0104-historia-quita-navidad",
@@ -2962,9 +2979,10 @@
     "instagram",
     "facebook"
    ],
-   "estado": "borrador",
+   "estado": "pendiente",
    "tipo": "historia",
-   "media": "media/historias/0104-quita-navidad.jpg"
+   "media": "media/historias/0104-quita-navidad.jpg",
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
   },
   {
    "id": "0105-historia-tarea-repites",
@@ -2973,9 +2991,10 @@
     "instagram",
     "facebook"
    ],
-   "estado": "borrador",
+   "estado": "pendiente",
    "tipo": "historia",
-   "media": "media/historias/0105-tarea-repites.jpg"
+   "media": "media/historias/0105-tarea-repites.jpg",
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
   },
   {
    "id": "0108-historia-correos-para-nada",
@@ -2984,9 +3003,10 @@
     "instagram",
     "facebook"
    ],
-   "estado": "borrador",
+   "estado": "pendiente",
    "tipo": "historia",
-   "media": "media/historias/0108-correos-para-nada.jpg"
+   "media": "media/historias/0108-correos-para-nada.jpg",
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
   },
   {
    "id": "0111-historia-chatbot-pedidos",
@@ -2995,9 +3015,10 @@
     "instagram",
     "facebook"
    ],
-   "estado": "borrador",
+   "estado": "pendiente",
    "tipo": "historia",
-   "media": "media/historias/0111-chatbot-pedidos.jpg"
+   "media": "media/historias/0111-chatbot-pedidos.jpg",
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
   },
   {
    "id": "0113-historia-resenas-compradas",
@@ -3006,9 +3027,10 @@
     "instagram",
     "facebook"
    ],
-   "estado": "borrador",
+   "estado": "pendiente",
    "tipo": "historia",
-   "media": "media/historias/0113-resenas-compradas.jpg"
+   "media": "media/historias/0113-resenas-compradas.jpg",
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
   },
   {
    "id": "0115-historia-foto-ticket",
@@ -3017,9 +3039,10 @@
     "instagram",
     "facebook"
    ],
-   "estado": "borrador",
+   "estado": "pendiente",
    "tipo": "historia",
-   "media": "media/historias/0115-foto-ticket.jpg"
+   "media": "media/historias/0115-foto-ticket.jpg",
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
   },
   {
    "id": "0118-historia-telefono-22h",
@@ -3028,9 +3051,10 @@
     "instagram",
     "facebook"
    ],
-   "estado": "borrador",
+   "estado": "pendiente",
    "tipo": "historia",
-   "media": "media/historias/0118-telefono-22h.jpg"
+   "media": "media/historias/0118-telefono-22h.jpg",
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
   },
   {
    "id": "0120-historia-por-donde-empiezo",
@@ -3039,9 +3063,10 @@
     "instagram",
     "facebook"
    ],
-   "estado": "borrador",
+   "estado": "pendiente",
    "tipo": "historia",
-   "media": "media/historias/0120-por-donde-empiezo.jpg"
+   "media": "media/historias/0120-por-donde-empiezo.jpg",
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
   },
   {
    "id": "0122-historia-se-acaba",
@@ -3050,9 +3075,10 @@
     "instagram",
     "facebook"
    ],
-   "estado": "borrador",
+   "estado": "pendiente",
    "tipo": "historia",
-   "media": "media/historias/0122-se-acaba.jpg"
+   "media": "media/historias/0122-se-acaba.jpg",
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
   },
   {
    "id": "1226-chatbot",
@@ -3072,7 +3098,8 @@
     "media/1226-chatbot-7.jpg"
    ],
    "texto": "Chatbot de WhatsApp para tu negocio: lo que te escriben cuando ya has cerrado tiene respuesta.\n\nContesta con tus horarios, tus precios y tu agenda, y si hace falta consulta tu ERP o tu CRM. Lo que no sabe te lo pasa a ti con la conversación entera. Ya tenemos más de 20 chatbots y agentes funcionando.\n\nLos negocios del carrusel son ejemplos.\n\nEnvíaselo a quien contesta el WhatsApp en tu negocio. Y si quieres saber si te compensa, comenta IA.\n\n#InteligenciaArtificial #PymesCórdoba #Automatización",
-   "estado": "borrador"
+   "estado": "pendiente",
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
   },
   {
    "id": "1230-ia-2026",
@@ -3092,7 +3119,8 @@
     "media/1230-ia-2026-7.jpg"
    ],
    "texto": "Inteligencia artificial en negocios reales: lo que ya hace por nuestros clientes en 2026.\n\nMás de 20 chatbots y agentes en marcha. Unas 200 llamadas al día atendidas entre todos. Más de 300 correos diarios clasificados en empresas de hasta 90 trabajadores. Facturas y compras que ya no se teclean. Todo conectado por API y MCP a los ERP y CRM de cada cliente.\n\n¿Qué quieres quitarte de encima en 2027? Dímelo en comentarios y te digo si se puede automatizar.\n\n#InteligenciaArtificial #PymesCórdoba #Automatización",
-   "estado": "borrador"
+   "estado": "pendiente",
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
   },
   {
    "id": "0102-agente-voz",
@@ -3112,7 +3140,8 @@
     "media/0102-agente-voz-7.jpg"
    ],
    "texto": "Agente de voz con IA: coge el teléfono mientras tú atiendes.\n\nContesta a cualquier hora, toma la cita o el pedido y te deja un resumen escrito de cada llamada. Solo responde con la información que le das: si no sabe algo, te pasa la llamada o toma nota. Entre los que tenemos en marcha atienden unas 200 llamadas al día.\n\nLos negocios del carrusel son ejemplos.\n\nGuárdalo y mira hoy cuántas llamadas perdidas tienes. Si quieres echar la cuenta conmigo, comenta IA.\n\n#InteligenciaArtificial #PymesCórdoba #Automatización",
-   "estado": "borrador"
+   "estado": "pendiente",
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
   },
   {
    "id": "0106-facturas",
@@ -3132,7 +3161,8 @@
     "media/0106-facturas-7.jpg"
    ],
    "texto": "Facturas sin teclear: la IA las lee, saca los datos y los pasa a tu programa.\n\nFoto del ticket, PDF en el correo o escáner. Proveedor, NIF, fecha, base, IVA y total. Lo dudoso te lo marca para que lo revises, nunca se lo inventa. Ya funciona en empresas reales.\n\nLos datos del carrusel son de ejemplo.\n\nEnvíaselo a quien lleva las facturas. Y si tecleas más de veinte al mes, comenta IA.\n\n#InteligenciaArtificial #PymesCórdoba #Automatización",
-   "estado": "borrador"
+   "estado": "pendiente",
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
   },
   {
    "id": "0113-correo",
@@ -3152,7 +3182,8 @@
     "media/0113-correo-7.jpg"
    ],
    "texto": "Clasificación de correo con IA: tu bandeja ordenada antes de abrirla.\n\nLo urgente te avisa al móvil, cada correo va a su carpeta, las facturas van a contabilidad y las preguntas de siempre te esperan con la respuesta escrita. Ya funciona en empresas de hasta 90 trabajadores con más de 300 correos al día.\n\nLos correos del carrusel son de ejemplo.\n\nGuárdalo. Y si el correo se te come la mañana, comenta IA.\n\n#InteligenciaArtificial #PymesCórdoba #Automatización",
-   "estado": "borrador"
+   "estado": "pendiente",
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
   },
   {
    "id": "0120-compra",
@@ -3171,7 +3202,8 @@
     "media/0120-compra-6.jpg"
    ],
    "texto": "Compra inteligente con IA: que te avise antes de que falte.\n\nAprende de tus ventas, de las fiestas y de lo que tarda cada proveedor, y te deja el pedido preparado para que lo revises. Ni falta ni sobra. Ya funciona conectada al programa de ventas de nuestros clientes.\n\nLos datos del carrusel son de ejemplo.\n\n¿Qué se te acaba siempre en el peor momento? Cuéntamelo en comentarios.\n\n#InteligenciaArtificial #PymesCórdoba #Automatización",
-   "estado": "borrador"
+   "estado": "pendiente",
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
   },
   {
    "id": "1230-li-presentacion",
