@@ -2763,10 +2763,10 @@
     "instagram",
     "facebook"
    ],
-   "estado": "pendiente",
+   "estado": "borrador",
    "tipo": "historia",
    "media": "media/historias/1224-felices-fiestas.jpg",
-   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
+   "nota": "Nueva versión con foto de Priego (21/12). Pendiente de que Antonio la apruebe."
   },
   {
    "id": "1226-historia-fotos",
@@ -2799,10 +2799,10 @@
     "instagram",
     "facebook"
    ],
-   "estado": "pendiente",
+   "estado": "borrador",
    "tipo": "historia",
    "media": "media/historias/1231-feliz-2027.jpg",
-   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
+   "nota": "Nueva versión con foto de Priego (21/12). Pendiente de que Antonio la apruebe."
   },
   {
    "id": "0102-historia-desde-390",
@@ -2823,10 +2823,10 @@
     "instagram",
     "facebook"
    ],
-   "estado": "pendiente",
+   "estado": "borrador",
    "tipo": "historia",
    "media": "media/historias/0106-reyes.jpg",
-   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
+   "nota": "Nueva versión con foto de Priego (21/12). Pendiente de que Antonio la apruebe."
   },
   {
    "id": "0107-historia-panadera-rebajas",
@@ -3325,6 +3325,18 @@
    "estado": "borrador",
    "nota": "Falta el PDF de 4 o 5 páginas. Prueba de las 17:00.",
    "titulo_documento": "Facturas y compra inteligente"
+  },
+  {
+   "id": "1227-historia-desde-priego",
+   "fecha": "2026-12-27T14:30:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado": "borrador",
+   "tipo": "historia",
+   "media": "media/historias/1227-desde-priego.jpg",
+   "nota": "Nueva (21/12), con foto de Priego. Pendiente de aprobar."
   }
  ]
 }
