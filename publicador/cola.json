@@ -2482,7 +2482,7 @@
     "instagram",
     "facebook"
    ],
-   "estado": "borrador",
+   "estado": "descartada",
    "tipo": "carrusel",
    "medios": [
     "media/noticias/n-1206-verifactu-plazo-1.jpg",
@@ -2499,7 +2499,7 @@
     "instagram",
     "facebook"
    ],
-   "estado": "borrador",
+   "estado": "descartada",
    "tipo": "historia",
    "media": "media/noticias/n-1206-verifactu-plazo-historia-1.jpg"
   },
@@ -2509,7 +2509,7 @@
    "redes": [
     "linkedin"
    ],
-   "estado": "borrador",
+   "estado": "descartada",
    "tipo": "carrusel",
    "medios": [
     "media/noticias/n-1206-verifactu-plazo-1.jpg",
