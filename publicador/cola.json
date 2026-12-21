@@ -2567,7 +2567,7 @@
    ],
    "tipo": "reel",
    "media": "media/1228-reel-presentacion.mp4",
-   "texto": "Si tienes un comercio en Córdoba y tu web no te trae llamadas, esto va contigo.\n\nSoy Antonio, de Bahiga. Hago webs para comercios de aquí: que se vean bien en el móvil, que digan tu horario y que te llamen con un toque. Desde 390 € sin IVA, y antes de pagar nada puedes ver catorce de muestra en bahiga.es/webs.\n\n¿Tu web te ha traído algún cliente este año?\n\nComenta WEB y te digo qué cambiaría en la tuya.\n\n#ComerciosDeCórdoba #PáginaWeb #Pymes",
+   "texto": "Inteligencia artificial para negocios de Córdoba que contestan lo mismo todo el día.\n\nSoy Antonio, de Bahiga, en Priego. Montamos chatbots que contestan el WhatsApp, agentes de voz que cogen el teléfono, correo que se ordena solo y facturas que no hay que teclear. Ya hay más de 20 funcionando, con unas 200 llamadas al día entre todos.\n\nComenta IA y te digo qué parte de tu día se puede automatizar.\n\n#InteligenciaArtificial #PymesCórdoba #Automatización",
    "portada_ms": 1000,
    "musica": {
     "buscar": "upbeat acoustic",
@@ -2612,7 +2612,8 @@
     "media/0106-resena-mala-7.jpg"
    ],
    "texto": "Una reseña mala, contestada bien.\n\n1. Contesta en dos días.\n2. No discutas, aunque no tenga razón del todo.\n3. Da las gracias y nombra el problema.\n4. Di qué cambias.\n5. El resto, por teléfono, no en Google.\n\nQuien va a ir a tu negocio lee la reseña y también tu respuesta. La reseña y el negocio del carrusel son inventados.\n\nGuárdalo. Y si tienes una sin contestar, escribe GOOGLE en comentarios y te ayudamos.\n\n#FichaDeGoogle #Reseñas #ComerciosDeCórdoba",
-   "estado": "borrador"
+   "estado": "descartada",
+   "nota": "Sustituida el 21/12 por el giro a IA (3 publicaciones por semana). Reutilizable más adelante."
   },
   {
    "id": "0107-reel-panadera-rebajas",
@@ -2703,7 +2704,8 @@
     "media/0120-cual-elegirias-fisio-6.jpg"
    ],
    "texto": "¿Cuál elegirías?\n\nTres decisiones de la web de una clínica de fisioterapia, cada una con dos opciones: la primera pantalla, cómo se pide cita y el menú.\n\nLa clínica es inventada.\n\nEscribe tus tres letras en comentarios (por ejemplo, B B A) y dinos por qué. Y si quieres que miremos la tuya, escribe WEB.\n\n#Fisioterapia #ComerciosDeCórdoba #PáginaWeb #Pymes",
-   "estado": "borrador"
+   "estado": "descartada",
+   "nota": "Sustituida el 21/12 por el giro a IA (3 publicaciones por semana). Reutilizable más adelante."
   },
   {
    "id": "0121-reel-panadera-resena",
@@ -2803,9 +2805,10 @@
     "instagram",
     "facebook"
    ],
-   "estado": "borrador",
+   "estado": "descartada",
    "tipo": "historia",
-   "media": "media/historias/0102-desde-390.jpg"
+   "media": "media/historias/0102-desde-390.jpg",
+   "nota": "Sustituida el 21/12 por el giro a IA (3 publicaciones por semana). Reutilizable más adelante."
   },
   {
    "id": "0106-historia-reyes",
@@ -2827,7 +2830,8 @@
    ],
    "estado": "borrador",
    "tipo": "historia",
-   "media": "media/historias/0107-panadera-rebajas.jpg"
+   "media": "media/historias/0107-panadera-rebajas.jpg",
+   "nota": "Solo sale si el reel de la panadera de ese día está terminado y aprobado."
   },
   {
    "id": "0109-historia-resenas",
@@ -2893,7 +2897,8 @@
    ],
    "estado": "borrador",
    "tipo": "historia",
-   "media": "media/historias/0121-panadera-resena.jpg"
+   "media": "media/historias/0121-panadera-resena.jpg",
+   "nota": "Solo sale si el reel de la panadera de ese día está terminado y aprobado."
   },
   {
    "id": "0123-historia-muestras",
@@ -2905,6 +2910,268 @@
    "estado": "borrador",
    "tipo": "historia",
    "media": "media/historias/0123-muestras.jpg"
+  },
+  {
+   "id": "1223-historia-whatsapp-fiestas",
+   "fecha": "2026-12-23T14:30:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado": "borrador",
+   "tipo": "historia",
+   "media": "media/historias/1223-whatsapp-fiestas.jpg"
+  },
+  {
+   "id": "1228-historia-cuenta-llamadas",
+   "fecha": "2026-12-28T14:30:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado": "borrador",
+   "tipo": "historia",
+   "media": "media/historias/1228-cuenta-llamadas.jpg"
+  },
+  {
+   "id": "1230-historia-resumen-ia",
+   "fecha": "2026-12-30T14:30:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado": "borrador",
+   "tipo": "historia",
+   "media": "media/historias/1230-resumen-ia.jpg"
+  },
+  {
+   "id": "0102-historia-200-llamadas",
+   "fecha": "2027-01-02T14:30:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado": "borrador",
+   "tipo": "historia",
+   "media": "media/historias/0102-200-llamadas.jpg"
+  },
+  {
+   "id": "0104-historia-quita-navidad",
+   "fecha": "2027-01-04T14:30:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado": "borrador",
+   "tipo": "historia",
+   "media": "media/historias/0104-quita-navidad.jpg"
+  },
+  {
+   "id": "0105-historia-tarea-repites",
+   "fecha": "2027-01-05T14:30:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado": "borrador",
+   "tipo": "historia",
+   "media": "media/historias/0105-tarea-repites.jpg"
+  },
+  {
+   "id": "0108-historia-correos-para-nada",
+   "fecha": "2027-01-08T14:30:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado": "borrador",
+   "tipo": "historia",
+   "media": "media/historias/0108-correos-para-nada.jpg"
+  },
+  {
+   "id": "0111-historia-chatbot-pedidos",
+   "fecha": "2027-01-11T14:30:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado": "borrador",
+   "tipo": "historia",
+   "media": "media/historias/0111-chatbot-pedidos.jpg"
+  },
+  {
+   "id": "0113-historia-resenas-compradas",
+   "fecha": "2027-01-13T14:30:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado": "borrador",
+   "tipo": "historia",
+   "media": "media/historias/0113-resenas-compradas.jpg"
+  },
+  {
+   "id": "0115-historia-foto-ticket",
+   "fecha": "2027-01-15T14:30:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado": "borrador",
+   "tipo": "historia",
+   "media": "media/historias/0115-foto-ticket.jpg"
+  },
+  {
+   "id": "0118-historia-telefono-22h",
+   "fecha": "2027-01-18T14:30:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado": "borrador",
+   "tipo": "historia",
+   "media": "media/historias/0118-telefono-22h.jpg"
+  },
+  {
+   "id": "0120-historia-por-donde-empiezo",
+   "fecha": "2027-01-20T14:30:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado": "borrador",
+   "tipo": "historia",
+   "media": "media/historias/0120-por-donde-empiezo.jpg"
+  },
+  {
+   "id": "0122-historia-se-acaba",
+   "fecha": "2027-01-22T14:30:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado": "borrador",
+   "tipo": "historia",
+   "media": "media/historias/0122-se-acaba.jpg"
+  },
+  {
+   "id": "1226-chatbot",
+   "fecha": "2026-12-26T21:00:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "tipo": "carrusel",
+   "medios": [
+    "media/1226-chatbot-1.jpg",
+    "media/1226-chatbot-2.jpg",
+    "media/1226-chatbot-3.jpg",
+    "media/1226-chatbot-4.jpg",
+    "media/1226-chatbot-5.jpg",
+    "media/1226-chatbot-6.jpg",
+    "media/1226-chatbot-7.jpg"
+   ],
+   "texto": "Chatbot de WhatsApp para tu negocio: lo que te escriben cuando ya has cerrado tiene respuesta.\n\nContesta con tus horarios, tus precios y tu agenda, y si hace falta consulta tu ERP o tu CRM. Lo que no sabe te lo pasa a ti con la conversación entera. Ya tenemos más de 20 chatbots y agentes funcionando.\n\nLos negocios del carrusel son ejemplos.\n\nEnvíaselo a quien contesta el WhatsApp en tu negocio. Y si quieres saber si te compensa, comenta IA.\n\n#InteligenciaArtificial #PymesCórdoba #Automatización",
+   "estado": "borrador"
+  },
+  {
+   "id": "1230-ia-2026",
+   "fecha": "2026-12-30T21:00:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "tipo": "carrusel",
+   "medios": [
+    "media/1230-ia-2026-1.jpg",
+    "media/1230-ia-2026-2.jpg",
+    "media/1230-ia-2026-3.jpg",
+    "media/1230-ia-2026-4.jpg",
+    "media/1230-ia-2026-5.jpg",
+    "media/1230-ia-2026-6.jpg",
+    "media/1230-ia-2026-7.jpg"
+   ],
+   "texto": "Inteligencia artificial en negocios reales: lo que ya hace por nuestros clientes en 2026.\n\nMás de 20 chatbots y agentes en marcha. Unas 200 llamadas al día atendidas entre todos. Más de 300 correos diarios clasificados en empresas de hasta 90 trabajadores. Facturas y compras que ya no se teclean. Todo conectado por API y MCP a los ERP y CRM de cada cliente.\n\n¿Qué quieres quitarte de encima en 2027? Dímelo en comentarios y te digo si se puede automatizar.\n\n#InteligenciaArtificial #PymesCórdoba #Automatización",
+   "estado": "borrador"
+  },
+  {
+   "id": "0102-agente-voz",
+   "fecha": "2027-01-02T21:00:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "tipo": "carrusel",
+   "medios": [
+    "media/0102-agente-voz-1.jpg",
+    "media/0102-agente-voz-2.jpg",
+    "media/0102-agente-voz-3.jpg",
+    "media/0102-agente-voz-4.jpg",
+    "media/0102-agente-voz-5.jpg",
+    "media/0102-agente-voz-6.jpg",
+    "media/0102-agente-voz-7.jpg"
+   ],
+   "texto": "Agente de voz con IA: coge el teléfono mientras tú atiendes.\n\nContesta a cualquier hora, toma la cita o el pedido y te deja un resumen escrito de cada llamada. Solo responde con la información que le das: si no sabe algo, te pasa la llamada o toma nota. Entre los que tenemos en marcha atienden unas 200 llamadas al día.\n\nLos negocios del carrusel son ejemplos.\n\nGuárdalo y mira hoy cuántas llamadas perdidas tienes. Si quieres echar la cuenta conmigo, comenta IA.\n\n#InteligenciaArtificial #PymesCórdoba #Automatización",
+   "estado": "borrador"
+  },
+  {
+   "id": "0106-facturas",
+   "fecha": "2027-01-06T21:00:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "tipo": "carrusel",
+   "medios": [
+    "media/0106-facturas-1.jpg",
+    "media/0106-facturas-2.jpg",
+    "media/0106-facturas-3.jpg",
+    "media/0106-facturas-4.jpg",
+    "media/0106-facturas-5.jpg",
+    "media/0106-facturas-6.jpg",
+    "media/0106-facturas-7.jpg"
+   ],
+   "texto": "Facturas sin teclear: la IA las lee, saca los datos y los pasa a tu programa.\n\nFoto del ticket, PDF en el correo o escáner. Proveedor, NIF, fecha, base, IVA y total. Lo dudoso te lo marca para que lo revises, nunca se lo inventa. Ya funciona en empresas reales.\n\nLos datos del carrusel son de ejemplo.\n\nEnvíaselo a quien lleva las facturas. Y si tecleas más de veinte al mes, comenta IA.\n\n#InteligenciaArtificial #PymesCórdoba #Automatización",
+   "estado": "borrador"
+  },
+  {
+   "id": "0113-correo",
+   "fecha": "2027-01-13T21:00:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "tipo": "carrusel",
+   "medios": [
+    "media/0113-correo-1.jpg",
+    "media/0113-correo-2.jpg",
+    "media/0113-correo-3.jpg",
+    "media/0113-correo-4.jpg",
+    "media/0113-correo-5.jpg",
+    "media/0113-correo-6.jpg",
+    "media/0113-correo-7.jpg"
+   ],
+   "texto": "Clasificación de correo con IA: tu bandeja ordenada antes de abrirla.\n\nLo urgente te avisa al móvil, cada correo va a su carpeta, las facturas van a contabilidad y las preguntas de siempre te esperan con la respuesta escrita. Ya funciona en empresas de hasta 90 trabajadores con más de 300 correos al día.\n\nLos correos del carrusel son de ejemplo.\n\nGuárdalo. Y si el correo se te come la mañana, comenta IA.\n\n#InteligenciaArtificial #PymesCórdoba #Automatización",
+   "estado": "borrador"
+  },
+  {
+   "id": "0120-compra",
+   "fecha": "2027-01-20T21:00:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "tipo": "carrusel",
+   "medios": [
+    "media/0120-compra-1.jpg",
+    "media/0120-compra-2.jpg",
+    "media/0120-compra-3.jpg",
+    "media/0120-compra-4.jpg",
+    "media/0120-compra-5.jpg",
+    "media/0120-compra-6.jpg"
+   ],
+   "texto": "Compra inteligente con IA: que te avise antes de que falte.\n\nAprende de tus ventas, de las fiestas y de lo que tarda cada proveedor, y te deja el pedido preparado para que lo revises. Ni falta ni sobra. Ya funciona conectada al programa de ventas de nuestros clientes.\n\nLos datos del carrusel son de ejemplo.\n\n¿Qué se te acaba siempre en el peor momento? Cuéntamelo en comentarios.\n\n#InteligenciaArtificial #PymesCórdoba #Automatización",
+   "estado": "borrador"
   }
  ]
 }
