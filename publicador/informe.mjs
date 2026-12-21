@@ -55,7 +55,13 @@ if (ptk) {
   const posts = await get(`/${PAGE_ID}/posts`, { fields: 'id,message,created_time,permalink_url,shares,reactions.summary(true),comments.summary(true)', limit: '30' }, ptk);
   informe.facebook_publicaciones = (posts.data || []).map((p) => ({ fecha: p.created_time, enlace: p.permalink_url, texto: (p.message || '').slice(0, 120), reacciones: p.reactions?.summary?.total_count, comentarios: p.comments?.summary?.total_count, compartidos: p.shares?.count || 0 }));
   if (posts.error) informe.facebook_publicaciones_error = posts.error;
-  informe.facebook_28d = await get(`/${PAGE_ID}/insights`, { metric: 'page_impressions_unique,page_post_engagements,page_follows', period: 'days_28' }, ptk);
+  // page_impressions_unique dejó de existir el 15/06/2026: lo sustituye page_total_media_view_unique.
+  // Se pide cada métrica por separado para que una que Meta retire no tumbe las demás.
+  informe.facebook_28d = {};
+  for (const metric of ['page_total_media_view_unique', 'page_post_engagements', 'page_follows']) {
+    const d = await get(`/${PAGE_ID}/insights`, { metric, period: 'days_28' }, ptk);
+    informe.facebook_28d[metric] = d.error ? { error: d.error } : d.data?.[0]?.values?.at(-1)?.value ?? null;
+  }
 }
 // Las dos cifras que miramos cada semana: lo que trae gente nueva (compartidos + guardados)
 // y lo que trae clientes (comentarios con palabra clave: WEB, GOOGLE...).
