@@ -1,0 +1,47 @@
+{
+ "id": "0118-reel-copias",
+ "video": "media/crudo/0118-antonio-copias.mp4",
+ "ubicacion": "PRIEGO DE CÓRDOBA",
+ "nota": "Tiempos estimados. Cuando llegue el vídeo se ajustan los «a» de cada frase a la voz.",
+ "frases": [
+  {
+   "a": 0.3,
+   "texto": "Si mañana tu web desaparece, *¿desde cuándo la recuperas?*"
+  },
+  {
+   "a": 4.2,
+   "texto": "Muchos plugins de copias las guardan por defecto en el mismo servidor que la web."
+  },
+  {
+   "a": 9.4,
+   "texto": "Si se cae el servidor, *se cae la copia con él.*"
+  },
+  {
+   "a": 12.8,
+   "texto": "La copia tiene que estar fuera, ser diaria, y alguien tiene que probar que se puede restaurar."
+  },
+  {
+   "a": 19.6,
+   "texto": "Comenta *WEB* y te digo dónde están las copias de la tuya.",
+   "b": 25
+  }
+ ],
+ "tarjetas": [
+  {
+   "tipo": "nota",
+   "texto": "Última copia: *hace 214 días*<br><small>Ejemplo</small>",
+   "a": 0.8,
+   "b": 4.0
+  },
+  {
+   "tipo": "nota",
+   "texto": "*Fuera* · *Diaria* · *Probada*",
+   "a": 13.0,
+   "b": 19.4
+  }
+ ],
+ "cta": {
+  "a": 20.0,
+  "texto": "Comenta WEB"
+ }
+}

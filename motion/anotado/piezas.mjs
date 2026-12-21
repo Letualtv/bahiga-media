@@ -49,6 +49,10 @@ export const BIEN = `
   <div class="b-res"><b>4,8</b><span><u>★★★★★</u>132 reseñas en Google</span></div>
   <div class="b-lista"><div><i></i><span><b>Hogaza de masa madre</b>Cada día desde las 7:00</span></div><div><i></i><span><b>Roscos y dulces</b>Viernes y sábado</span></div></div>
 </div>`;
+// Pantalla de llamadas recientes (21/12/2026), para portadas que enseñan el problema. filas: [nombre, hora, perdida].
+export const LLAMADAS = (filas) => `<div class="w tel">${ESTADO()}<h3>Recientes</h3>${filas.map(([n, h, p]) => `<div class=ll data-p="${p ? 1 : 0}"><i>${n.slice(0, 1)}</i><span><b class="${p ? 'rojo' : ''}">${n}</b><small>${p ? 'Llamada perdida' : 'Móvil'}</small></span><em>${h}</em></div>`).join('')}</div>`;
+// Flecha a mano alzada con punta cerrada. d: trazo en un lienzo de 240x120; estilo: posición y tamaño.
+export const FLECHA = (d = 'M10 104 C 60 34, 140 22, 214 58', estilo = '') => `<svg class=flecha style="${estilo}" viewBox="0 0 240 120"><defs><marker id=pt viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z"/></marker></defs><path d="${d}" marker-end="url(#pt)"/></svg>`;
 export const movil = (web, { url = 'panaderialamiga.example', y = 0, extra = '', cls = '', estilo = '' } = {}) => `
 <div class="movil ${cls}" style="${estilo}"><i class="bt b1"></i><i class="bt b2"></i><i class="bt b3"></i>
   <div class="pant"><div class="isla"></div><div class="esc" style="top:${y * 1.431}px">${web}</div>${extra}${BARRA(url)}</div></div>`;
@@ -68,6 +72,11 @@ body.coral{background:radial-gradient(900px 800px at 85% 20%,#F08A5E,#E8683C 60%
 .fan{position:absolute;right:-30px;top:60px;font-family:DI;font-size:760px;line-height:.8;color:transparent;-webkit-text-stroke:2px rgba(232,104,60,.34);z-index:0;letter-spacing:-30px}
 .portada .fan{right:20px;top:330px;font-size:1100px;-webkit-text-stroke:3px rgba(232,104,60,.4)}
 .coral .fan{-webkit-text-stroke:3px rgba(15,28,36,.16);right:40px;top:520px;font-size:1000px}
+/* hueso (21/12/2026): el carrusel guardable de cada semana va en claro y sin numeral fantasma, para distinguirlo en la cuadrícula */
+body.hueso{background:radial-gradient(900px 700px at 80% 70%,#FFFFFF 0%,#F3EFE9 70%);color:#0F1C24}body.hueso:after{opacity:.12}
+.hueso .fan{display:none}.hueso .pg{color:#E8683C}.hueso .pie{opacity:.55}.hueso .n{color:#3A4A54}
+.hueso .movil{box-shadow:0 50px 90px rgba(15,28,36,.35),0 10px 24px rgba(15,28,36,.2),inset 0 0 0 2px rgba(255,255,255,.14)}
+.hueso .chip{background:#0F1C24;color:#FAF8F5;box-shadow:0 14px 30px rgba(15,28,36,.25)}.hueso .chip b{color:#0F1C24}
 .num{position:absolute;left:80px;top:176px;font-family:DI;font-size:60px;color:#E8683C;line-height:1;z-index:10}
 .t{position:absolute;left:76px;right:70px;top:246px;font-family:D;font-size:108px;line-height:.98;letter-spacing:-2.5px;z-index:10}.t i{font-family:DI;font-style:normal;color:#E8683C}
 .portada .t{top:176px;font-size:118px;right:120px}.partida .t{top:176px;font-size:96px;right:60px}.partida .n{top:392px;width:auto;right:80px;font-size:30px;position:absolute;left:80px;display:none}
@@ -104,6 +113,12 @@ body.coral{background:radial-gradient(900px 800px at 85% 20%,#F08A5E,#E8683C 60%
 .sk{margin:14px 14px 0;border-radius:8px;background:linear-gradient(90deg,#EEF0F2,#F7F8F9,#EEF0F2)}.sk.a{height:34px;width:52%}.sk.b{height:170px}.sk.c{height:14px;width:80%}.sk.d{height:14px;width:60%}
 .giro{position:absolute;left:50%;top:330px;width:70px;height:70px;margin-left:-35px;border-radius:50%;border:7px solid #E3E6E9;border-top-color:#7C8691;background:#fff;box-shadow:0 0 0 14px #fff}
 .mini{background:#EDEEF0;height:880px}.mini-in{width:372px;transform:scale(.46);transform-origin:50% 0;margin-top:26px;box-shadow:0 1px 0 #CCC,0 10px 24px rgba(0,0,0,.12)}.mini-in .w{min-height:0}
+/* llamadas */
+.tel{font-family:U,system-ui,sans-serif;background:#fff;padding:0 0 20px}.tel h3{margin:14px 18px 8px;font:700 30px U6;color:#111}
+.ll{display:flex;align-items:center;gap:12px;padding:11px 18px;border-bottom:1px solid #EEE}.ll i{width:38px;height:38px;border-radius:50%;background:#C9CDD2;color:#fff;display:grid;place-items:center;font:600 16px U6;font-style:normal}
+.ll span{flex:1}.ll b{display:block;font:600 15px U6;color:#111}.ll b.rojo{color:#E5352B}.ll small{font-size:11.5px;color:#8A8F93}.ll em{font-style:normal;font-size:12.5px;color:#8A8F93}
+/* flecha de anotación: <svg class=flecha><defs>…marker…</defs><path …></svg> */
+.flecha{position:absolute;z-index:13}.flecha path{fill:none;stroke:#E8683C;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}.flecha marker path{fill:#E8683C;stroke:none}
 /* web bien */
 .bien{font-family:U,system-ui,sans-serif;background:#FBF6EE;color:#2B1D12}
 .b-hero{height:420px;padding:0 20px 20px;color:#fff;display:flex;flex-direction:column;background:linear-gradient(180deg,rgba(24,14,6,.5) 0%,rgba(24,14,6,.12) 34%,rgba(24,14,6,.86) 100%),${PAN} center/cover}
@@ -169,7 +184,7 @@ export async function render(ID, L, css = '', { ancho = 1080, alto = 1350 } = {}
   const { mkdirSync } = await import('node:fs');
   const total = L.length;
   const html = (s, i) => `<html><head><style>${CSS}${css}</style></head><body class="${s.cls || ''}">
-  <div class=m>${arco(56, s.cls === 'coral' ? '#0F1C24' : '#FAF8F5')}Bahiga.</div><div class=pg>0${i + 1} / 0${total}</div>
+  <div class=m>${arco(56, /coral|hueso/.test(s.cls || '') ? '#0F1C24' : '#FAF8F5')}Bahiga.</div><div class=pg>0${i + 1} / 0${total}</div>
   ${s.fantasma ? `<div class=fan>${s.fantasma}</div>` : ''}${s.num ? `<div class=num>${s.num}</div>` : ''}
   <div class=t>${co(s.t)}</div>${s.n ? `<div class=n>${s.n}</div>` : ''}${s.cuerpo || ''}
   <div class=pie>BAHIGA.ES</div></body></html>`;

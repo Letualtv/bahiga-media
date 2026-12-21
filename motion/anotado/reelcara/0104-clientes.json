@@ -1,0 +1,47 @@
+{
+ "id": "0104-reel-clientes",
+ "video": "media/crudo/0104-antonio-clientes.mp4",
+ "ubicacion": "PRIEGO DE CÓRDOBA",
+ "nota": "Tiempos estimados. Cuando llegue el vídeo se ajustan los «a» de cada frase a la voz.",
+ "frases": [
+  {
+   "a": 0.3,
+   "texto": "¿Cuántos clientes te trajo tu web este año? Si no lo sabes, *no eres el único.*"
+  },
+  {
+   "a": 5.2,
+   "texto": "La mayoría de webs de comercio no cuentan nada: ni visitas, ni llamadas, ni mensajes."
+  },
+  {
+   "a": 10.6,
+   "texto": "Con tres datos basta: cuánta gente entra, *cuántos te llaman* y cuántos te escriben."
+  },
+  {
+   "a": 16.4,
+   "texto": "Eso es lo que ven mis clientes cada mes en su panel."
+  },
+  {
+   "a": 19.8,
+   "texto": "Comenta *WEB* y te digo cómo medirlo en la tuya. ¿Tú lo sabes?",
+   "b": 25.5
+  }
+ ],
+ "tarjetas": [
+  {
+   "tipo": "nota",
+   "texto": "Visitas *?* · Llamadas *?* · Mensajes *?*",
+   "a": 5.6,
+   "b": 10.4
+  },
+  {
+   "tipo": "nota",
+   "texto": "*842* visitas · *37* llamadas · *19* mensajes<br><small>Datos de ejemplo</small>",
+   "a": 16.6,
+   "b": 19.6
+  }
+ ],
+ "cta": {
+  "a": 20.2,
+  "texto": "Comenta WEB"
+ }
+}

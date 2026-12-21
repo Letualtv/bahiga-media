@@ -1,0 +1,50 @@
+{
+ "portada": {
+  "img": "assets/g1.jpg",
+  "l1": "VENGO POR",
+  "l2": "LA OFERTA."
+ },
+ "llamada": {
+  "quien": "Cliente",
+  "mensajes": [
+   [
+    "el",
+    "Vengo por la oferta de la web."
+   ],
+   [
+    "ella",
+    "¿Qué oferta?"
+   ],
+   [
+    "el",
+    "La de Navidad."
+   ],
+   [
+    "ella",
+    "De 2023."
+   ]
+  ],
+  "sello": "OFERTA CADUCADA|HACE 3 AÑOS"
+ },
+ "giro": {
+  "img": "assets/g2.jpg",
+  "l1": "Tu web dice",
+  "l2": "lo que pusiste.",
+  "sub": "Si no la tocas, sigue diciendo lo de entonces."
+ },
+ "valor": {
+  "titulo": "Una vez al mes:",
+  "lineas": [
+   "Precios, ofertas y horario.",
+   "Diez minutos bastan."
+  ],
+  "url": "bahiga.es"
+ },
+ "cierre": {
+  "grande": "Escribe WEB",
+  "sub": [
+   "y te decimos qué está",
+   "caducado en la tuya."
+  ]
+ }
+}

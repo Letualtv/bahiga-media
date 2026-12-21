@@ -2519,6 +2519,392 @@
    ],
    "texto_linkedin": "Verifactu: la fecha límite pasa al 6 de octubre de 2028.\n\nLa Agencia Tributaria lo recoge en una nota del 25 de noviembre, a raíz del Real Decreto-ley 43/2026.\n\nLos obligados deberán tener adaptado su programa de facturación antes de esa fecha.\n\nPara un negocio pequeño significa que hay margen, pero no que el tema desaparezca. Quien factura con Word o Excel tendrá que pasar a un programa que cumpla, y conviene elegirlo con calma.\n\nLo que yo haría: apuntar la fecha, preguntar a quien da el programa si ya cumple y, en una tienda online, comprobar que la facturación y la tienda encajan.\n\n¿Sabes ya con qué programa vas a facturar en 2028?\n\nAntonio Pulido · Desarrollador Web & IA · bahiga.es\n\n#Verifactu #Pymes #Facturación",
    "primer_comentario": "Nota informativa de la Agencia Tributaria sobre la ampliación del plazo de adaptación de los sistemas de facturación (25/11/2026): https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu/nota-informativa-ampliacion-plazo-adaptacion-facturacion.html"
+  },
+  {
+   "id": "1223-antes-de-cerrar",
+   "fecha": "2026-12-23T21:00:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "tipo": "carrusel",
+   "medios": [
+    "media/1223-antes-de-cerrar-1.jpg",
+    "media/1223-antes-de-cerrar-2.jpg",
+    "media/1223-antes-de-cerrar-3.jpg",
+    "media/1223-antes-de-cerrar-4.jpg",
+    "media/1223-antes-de-cerrar-5.jpg",
+    "media/1223-antes-de-cerrar-6.jpg",
+    "media/1223-antes-de-cerrar-7.jpg"
+   ],
+   "texto": "Antes de cerrar el año, cinco cosas que revisar en tu web. Se miran en diez minutos.\n\n1. El horario de festivos en tu ficha de Google.\n2. Que se pueda llamar con un toque.\n3. Los precios de 2027.\n4. Fotos de este año.\n5. Cuándo se hizo la última copia de seguridad.\n\nLos negocios del carrusel son ejemplos inventados.\n\nGuárdalo para enero. Y si alguna no sabes cambiarla, escribe WEB en comentarios y te digo cómo.\n\n#ComerciosDeCórdoba #PáginaWeb #Pymes",
+   "estado": "borrador"
+  },
+  {
+   "id": "1224-reel-panadera-navidad",
+   "fecha": "2026-12-24T21:00:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "tipo": "reel",
+   "media": "media/1224-reel-panadera-navidad.mp4",
+   "texto": "Google dice que abres el 25. Y alguien se lo cree.\n\nEl horario de festivos se cambia en un minuto: ficha de Google, Editar perfil, Horario especial. Marca el 24, el 25, el 31, el 1 y el 6.\n\n¿Ya lo tienes puesto?\n\nEscribe GOOGLE en comentarios y te dejamos la ficha al día para todo el año.\n\n#FichaDeGoogle #ComerciosDeCórdoba #Navidad",
+   "portada_ms": 1000,
+   "musica": {
+    "buscar": "christmas",
+    "volumen_video": 40
+   },
+   "estado": "borrador",
+   "nota": "Falta renderizar en el ordenador de Antonio (guion en motion/reelhumor/episodios/)."
+  },
+  {
+   "id": "1228-reel-presentacion",
+   "fecha": "2026-12-28T21:00:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "tipo": "reel",
+   "media": "media/1228-reel-presentacion.mp4",
+   "texto": "Si tienes un comercio en Córdoba y tu web no te trae llamadas, esto va contigo.\n\nSoy Antonio, de Bahiga. Hago webs para comercios de aquí: que se vean bien en el móvil, que digan tu horario y que te llamen con un toque. Desde 390 € sin IVA, y antes de pagar nada puedes ver catorce de muestra en bahiga.es/webs.\n\n¿Tu web te ha traído algún cliente este año?\n\nComenta WEB y te digo qué cambiaría en la tuya.\n\n#ComerciosDeCórdoba #PáginaWeb #Pymes",
+   "portada_ms": 1000,
+   "musica": {
+    "buscar": "upbeat acoustic",
+    "volumen_video": 40
+   },
+   "estado": "borrador",
+   "nota": "Falta el vídeo de Antonio (guion en motion/anotado/reelcara/). Montaje: node motion/anotado/reelcara.mjs reelcara/<id>.json"
+  },
+  {
+   "id": "0104-reel-clientes",
+   "fecha": "2027-01-04T21:00:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "tipo": "reel",
+   "media": "media/0104-reel-clientes.mp4",
+   "texto": "¿Cuántos clientes te trajo tu web este año?\n\nLa mayoría de webs de comercio no cuentan nada. Con tres datos basta: cuánta gente entra, cuántos te llaman y cuántos te escriben. Es lo que ven los clientes de Bahiga cada mes en su panel.\n\nComenta WEB y te digo cómo medirlo en la tuya.\n\n#ComerciosDeCórdoba #PáginaWeb #Pymes",
+   "portada_ms": 1000,
+   "musica": {
+    "buscar": "upbeat acoustic",
+    "volumen_video": 40
+   },
+   "estado": "borrador",
+   "nota": "Falta el vídeo de Antonio (guion en motion/anotado/reelcara/). Montaje: node motion/anotado/reelcara.mjs reelcara/<id>.json"
+  },
+  {
+   "id": "0106-resena-mala",
+   "fecha": "2027-01-06T21:00:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "tipo": "carrusel",
+   "medios": [
+    "media/0106-resena-mala-1.jpg",
+    "media/0106-resena-mala-2.jpg",
+    "media/0106-resena-mala-3.jpg",
+    "media/0106-resena-mala-4.jpg",
+    "media/0106-resena-mala-5.jpg",
+    "media/0106-resena-mala-6.jpg",
+    "media/0106-resena-mala-7.jpg"
+   ],
+   "texto": "Una reseña mala, contestada bien.\n\n1. Contesta en dos días.\n2. No discutas, aunque no tenga razón del todo.\n3. Da las gracias y nombra el problema.\n4. Di qué cambias.\n5. El resto, por teléfono, no en Google.\n\nQuien va a ir a tu negocio lee la reseña y también tu respuesta. La reseña y el negocio del carrusel son inventados.\n\nGuárdalo. Y si tienes una sin contestar, escribe GOOGLE en comentarios y te ayudamos.\n\n#FichaDeGoogle #Reseñas #ComerciosDeCórdoba",
+   "estado": "borrador"
+  },
+  {
+   "id": "0107-reel-panadera-rebajas",
+   "fecha": "2027-01-07T21:00:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "tipo": "reel",
+   "media": "media/0107-reel-panadera-rebajas.mp4",
+   "texto": "La oferta de Navidad sigue en la web. La de 2023.\n\nTu web dice lo que pusiste. Si no la tocas, sigue diciendo lo de entonces. Una vez al mes, mira precios, ofertas y horario: diez minutos bastan.\n\n¿Cuándo tocaste la tuya por última vez?\n\nEscribe WEB en comentarios y te decimos qué está caducado en la tuya.\n\n#ComerciosDeCórdoba #PáginaWeb #Pymes",
+   "portada_ms": 1000,
+   "musica": {
+    "buscar": "upbeat acoustic",
+    "volumen_video": 40
+   },
+   "estado": "borrador",
+   "nota": "Falta renderizar en el ordenador de Antonio (guion en motion/reelhumor/episodios/)."
+  },
+  {
+   "id": "0111-reel-llamadas",
+   "fecha": "2027-01-11T21:00:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "tipo": "reel",
+   "media": "media/0111-reel-llamadas.mp4",
+   "texto": "Si el teléfono suena mientras atiendes, esa llamada se pierde. Y casi nadie vuelve a llamar.\n\nTres arreglos que no cuestan casi nada:\n1. WhatsApp en la web, para quien prefiere escribir.\n2. El horario claro, para que llamen cuando puedes coger.\n3. Un formulario que te llegue al móvil.\n\n¿Cuántas pierdes tú al día?\n\nComenta WEB y te digo cuál encaja en tu negocio.\n\n#ComerciosDeCórdoba #PáginaWeb #Pymes",
+   "portada_ms": 1000,
+   "musica": {
+    "buscar": "upbeat acoustic",
+    "volumen_video": 40
+   },
+   "estado": "borrador",
+   "nota": "Falta el vídeo de Antonio (guion en motion/anotado/reelcara/). Montaje: node motion/anotado/reelcara.mjs reelcara/<id>.json"
+  },
+  {
+   "id": "0114-reel-panadera-contrasena",
+   "fecha": "2027-01-14T21:00:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "tipo": "reel",
+   "media": "media/0114-reel-panadera-contrasena.mp4",
+   "texto": "Quiere cambiar una foto de la web. La contraseña la tiene su sobrino. Su sobrino está en Australia.\n\nTu web es tuya y las claves también: el dominio y un usuario de administrador, siempre a tu nombre.\n\n¿Sabes a nombre de quién está tu dominio?\n\nEscribe WEB en comentarios y te ayudamos a recuperar el acceso.\n\n#ComerciosDeCórdoba #PáginaWeb #Pymes",
+   "portada_ms": 1000,
+   "musica": {
+    "buscar": "upbeat acoustic",
+    "volumen_video": 40
+   },
+   "estado": "borrador",
+   "nota": "Falta renderizar en el ordenador de Antonio (guion en motion/reelhumor/episodios/)."
+  },
+  {
+   "id": "0118-reel-copias",
+   "fecha": "2027-01-18T21:00:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "tipo": "reel",
+   "media": "media/0118-reel-copias.mp4",
+   "texto": "Si mañana tu web desaparece, ¿desde cuándo la recuperas?\n\nMuchos plugins de copias guardan la copia por defecto en el mismo servidor que la web. Si se cae el servidor, se cae la copia con él. La copia tiene que estar fuera, ser diaria y alguien tiene que probar que se restaura.\n\nComenta WEB y te digo dónde están las copias de la tuya.\n\n#CopiasDeSeguridad #WordPress #ComerciosDeCórdoba",
+   "portada_ms": 1000,
+   "musica": {
+    "buscar": "upbeat acoustic",
+    "volumen_video": 40
+   },
+   "estado": "borrador",
+   "nota": "Falta el vídeo de Antonio (guion en motion/anotado/reelcara/). Montaje: node motion/anotado/reelcara.mjs reelcara/<id>.json"
+  },
+  {
+   "id": "0120-cual-elegirias-fisio",
+   "fecha": "2027-01-20T21:00:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "tipo": "carrusel",
+   "medios": [
+    "media/0120-cual-elegirias-fisio-1.jpg",
+    "media/0120-cual-elegirias-fisio-2.jpg",
+    "media/0120-cual-elegirias-fisio-3.jpg",
+    "media/0120-cual-elegirias-fisio-4.jpg",
+    "media/0120-cual-elegirias-fisio-5.jpg",
+    "media/0120-cual-elegirias-fisio-6.jpg"
+   ],
+   "texto": "¿Cuál elegirías?\n\nTres decisiones de la web de una clínica de fisioterapia, cada una con dos opciones: la primera pantalla, cómo se pide cita y el menú.\n\nLa clínica es inventada.\n\nEscribe tus tres letras en comentarios (por ejemplo, B B A) y dinos por qué. Y si quieres que miremos la tuya, escribe WEB.\n\n#Fisioterapia #ComerciosDeCórdoba #PáginaWeb #Pymes",
+   "estado": "borrador"
+  },
+  {
+   "id": "0121-reel-panadera-resena",
+   "fecha": "2027-01-21T21:00:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "tipo": "reel",
+   "media": "media/0121-reel-panadera-resena.mp4",
+   "texto": "Una estrella. En marzo. Sin contestar.\n\nLas reseñas se contestan, también las malas: quien va a ir lee la reseña y tu respuesta. Esta semana, abre tu ficha de Google y contesta las pendientes.\n\n¿Cuántas tienes sin contestar?\n\nEscribe GOOGLE en comentarios y te ayudamos a contestarlas.\n\n#FichaDeGoogle #Reseñas #ComerciosDeCórdoba",
+   "portada_ms": 1000,
+   "musica": {
+    "buscar": "upbeat acoustic",
+    "volumen_video": 40
+   },
+   "estado": "borrador",
+   "nota": "Falta renderizar en el ordenador de Antonio (guion en motion/reelhumor/episodios/)."
+  },
+  {
+   "id": "0125-reel-un-dia",
+   "fecha": "2027-01-25T21:00:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "tipo": "reel",
+   "media": "media/0125-reel-un-dia.mp4",
+   "texto": "Esto es lo que hago un martes cualquiera.\n\nPor la mañana, cambios en webs de clientes: un precio, una foto, un horario. A mediodía, que las copias estén hechas y que todas las webs sigan en pie. Por la tarde, la web nueva de un comercio de aquí.\n\n¿Qué parte quieres ver más?\n\nY si quieres la tuya, comenta WEB.\n\n#ComerciosDeCórdoba #PáginaWeb #Pymes",
+   "portada_ms": 1000,
+   "musica": {
+    "buscar": "upbeat acoustic",
+    "volumen_video": 40
+   },
+   "estado": "borrador",
+   "nota": "Falta el vídeo de Antonio (guion en motion/anotado/reelcara/). Montaje: node motion/anotado/reelcara.mjs reelcara/<id>.json Reserva: fuera del plan del 22/12 al 24/1."
+  },
+  {
+   "id": "1222-historia-horario-navidad",
+   "fecha": "2026-12-22T14:30:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado": "borrador",
+   "tipo": "historia",
+   "media": "media/historias/1222-horario-navidad.jpg"
+  },
+  {
+   "id": "1224-historia-felices-fiestas",
+   "fecha": "2026-12-24T14:30:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado": "borrador",
+   "tipo": "historia",
+   "media": "media/historias/1224-felices-fiestas.jpg"
+  },
+  {
+   "id": "1226-historia-fotos",
+   "fecha": "2026-12-26T14:30:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado": "borrador",
+   "tipo": "historia",
+   "media": "media/historias/1226-fotos.jpg"
+  },
+  {
+   "id": "1229-historia-precios-2027",
+   "fecha": "2026-12-29T14:30:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado": "borrador",
+   "tipo": "historia",
+   "media": "media/historias/1229-precios-2027.jpg"
+  },
+  {
+   "id": "1231-historia-feliz-2027",
+   "fecha": "2026-12-31T14:30:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado": "borrador",
+   "tipo": "historia",
+   "media": "media/historias/1231-feliz-2027.jpg"
+  },
+  {
+   "id": "0102-historia-desde-390",
+   "fecha": "2027-01-02T14:30:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado": "borrador",
+   "tipo": "historia",
+   "media": "media/historias/0102-desde-390.jpg"
+  },
+  {
+   "id": "0106-historia-reyes",
+   "fecha": "2027-01-06T14:30:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado": "borrador",
+   "tipo": "historia",
+   "media": "media/historias/0106-reyes.jpg"
+  },
+  {
+   "id": "0107-historia-panadera-rebajas",
+   "fecha": "2027-01-07T14:30:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado": "borrador",
+   "tipo": "historia",
+   "media": "media/historias/0107-panadera-rebajas.jpg"
+  },
+  {
+   "id": "0109-historia-resenas",
+   "fecha": "2027-01-09T14:30:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado": "borrador",
+   "tipo": "historia",
+   "media": "media/historias/0109-resenas.jpg"
+  },
+  {
+   "id": "0112-historia-boton-llamar",
+   "fecha": "2027-01-12T14:30:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado": "borrador",
+   "tipo": "historia",
+   "media": "media/historias/0112-boton-llamar.jpg"
+  },
+  {
+   "id": "0114-historia-llamada-google",
+   "fecha": "2027-01-14T14:30:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado": "borrador",
+   "tipo": "historia",
+   "media": "media/historias/0114-llamada-google.jpg"
+  },
+  {
+   "id": "0116-historia-muestra-taller",
+   "fecha": "2027-01-16T14:30:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado": "borrador",
+   "tipo": "historia",
+   "media": "media/historias/0116-muestra-taller.jpg"
+  },
+  {
+   "id": "0119-historia-copia-fuera",
+   "fecha": "2027-01-19T14:30:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado": "borrador",
+   "tipo": "historia",
+   "media": "media/historias/0119-copia-fuera.jpg"
+  },
+  {
+   "id": "0121-historia-panadera-resena",
+   "fecha": "2027-01-21T14:30:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado": "borrador",
+   "tipo": "historia",
+   "media": "media/historias/0121-panadera-resena.jpg"
+  },
+  {
+   "id": "0123-historia-muestras",
+   "fecha": "2027-01-23T14:30:00+01:00",
+   "redes": [
+    "instagram",
+    "facebook"
+   ],
+   "estado": "borrador",
+   "tipo": "historia",
+   "media": "media/historias/0123-muestras.jpg"
   }
  ]
 }

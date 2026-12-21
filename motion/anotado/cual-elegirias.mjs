@@ -1,12 +1,14 @@
 // Carrusel «¿Cuál elegirías?»: tres decisiones de una web, cada una con dos opciones. Pensado para que se comente con tres letras.
-// Uso: node motion/anotado/cual-elegirias.mjs  →  media/1207-cual-elegirias-1.jpg … -6.jpg
+// Uso: node motion/anotado/cual-elegirias.mjs [negocio] [id] [--hueso]  →  media/<id>-1.jpg … -6.jpg (barbería y 1207-cual-elegirias por defecto)
 import { render } from './piezas.mjs';
 import { NEGOCIOS, con, CSS_NEG } from './negocios.mjs';
-const NEG = 'barberia', N = NEGOCIOS[NEG];
+const ARGS = process.argv.slice(2).filter((a) => !a.startsWith('--')), HUESO = process.argv.includes('--hueso');
+const NEG = ARGS[0] || 'barberia', ID = ARGS[1] || '1207-cual-elegirias', N = NEGOCIOS[NEG];
+const NOMBRE = { barberia: 'una barbería', taller: 'un taller', ropa: 'una tienda de ropa', fisio: 'una clínica de fisioterapia', flores: 'una floristería', panaderia: 'una panadería' }[NEG];
 const ab = (a, b) => `<div class="op oa"><em>A</em>${a}</div><div class="op ob"><em>B</em>${b}</div>`;
 const hero = (titulo, sub) => con(NEG, `<div class="hero"><b>${titulo}</b>${sub ? `<span>${sub}</span>` : ''}</div>`);
 const L = [
-  { cls: 'portada', fantasma: '?', t: '¿Cuál *elegirías?*', n: 'Tres decisiones de la web de una barbería. Elige A o B en cada una.',
+  { cls: 'portada', fantasma: '?', t: '¿Cuál *elegirías?*', n: `Tres decisiones de la web de ${NOMBRE}. Elige A o B en cada una.`,
     cuerpo: `<div class="letra la">A</div><div class="letra lb">B</div><div class="aviso">Negocio inventado.</div><div class="dz">Desliza →</div>` },
   { fantasma: '1', num: 'Decisión 1', t: 'La *primera pantalla.*',
     cuerpo: ab(hero('Bienvenidos a nuestra web', ''), hero(N.lema, N.sub)) },
@@ -31,4 +33,6 @@ const EXTRA = `
 .menu{display:flex;flex-wrap:wrap;gap:12px}.menu a{font:normal 27px U6;padding:12px 20px;border-radius:999px;border:2px solid #C9CDD1;color:#4A5560}.menu.corto a{font-size:40px;padding:20px 34px;border-color:#0F1C24;color:#0F1C24}
 .lista{position:absolute;left:80px;right:80px;top:720px;background:#FAF8F5;color:#0F1C24;border-radius:34px;padding:16px 40px;z-index:10;transform:rotate(-2deg);box-shadow:0 34px 70px rgba(0,0,0,.5)}.lista div{display:flex;gap:24px;align-items:center;font-size:38px;padding:28px 0;border-bottom:2px solid #E6E0D6}.lista div:last-child{border:0}.lista b{width:60px;height:60px;border-radius:50%;background:#E8683C;color:#0F1C24;font:normal 30px DI;display:grid;place-items:center;flex:none}
 `;
-await render('1207-cual-elegirias', L, CSS_NEG + EXTRA);
+// En hueso (carrusel guardable de la semana) todas las láminas salvo el cierre van en claro y sin numeral fantasma.
+if (HUESO) for (const l of L) if (l.cls !== 'coral') l.cls = `${l.cls || ''} hueso`.trim();
+await render(ID, L, CSS_NEG + EXTRA + (HUESO ? `.hueso .op,.hueso .lista{box-shadow:0 30px 64px rgba(15,28,36,.22);background:#fff}.hueso .la{background:#0F1C24;color:#FAF8F5}.hueso .letra{box-shadow:0 40px 80px rgba(15,28,36,.3)}.hueso .aviso{color:#6B747C}` : ''));

@@ -1,0 +1,23 @@
+{
+ "id": "1228-reel-presentacion",
+ "video": "media/crudo/1228-antonio-presentacion.mp4",
+ "ubicacion": "PRIEGO DE CÓRDOBA",
+ "nota": "Tiempos estimados para unos 28 s. Cuando llegue el vídeo se ajustan los «a» de cada frase a la voz.",
+ "frases": [
+  { "a": 0.3, "texto": "Si tienes un comercio en Córdoba y tu web *no te trae llamadas,* escucha esto." },
+  { "a": 4.9, "texto": "Soy Antonio, de Bahiga." },
+  { "a": 6.7, "texto": "Hago webs para comercios de aquí: que se vean bien *en el móvil,*" },
+  { "a": 10.7, "texto": "que digan tu horario y que te llamen *con un toque.*" },
+  { "a": 13.9, "texto": "Desde *390 euros,*" },
+  { "a": 15.7, "texto": "y antes de pagar nada puedes ver catorce de ejemplo en *bahiga.es/webs.*" },
+  { "a": 20.6, "texto": "Comenta *WEB* y te digo qué cambiaría en la tuya." },
+  { "a": 24.1, "texto": "¿Tu web te ha traído *algún cliente* este año?", "b": 27.6 }
+ ],
+ "tarjetas": [
+  { "tipo": "muestra", "sector": "peluqueria", "a": 7.2, "b": 10.6, "giro": 0 },
+  { "tipo": "ficha", "nombre": "Taller La Rampa", "linea": "*Abierto ahora* · cierra a las 20:00", "a": 11.0, "b": 13.8 },
+  { "tipo": "precio", "valor": "390 €", "sub": "Landing con el dominio del primer año. Sin IVA.", "a": 14.0, "b": 17.0 },
+  { "tipo": "nota", "texto": "*14* webs de muestra en bahiga.es/webs", "a": 17.4, "b": 20.4 }
+ ],
+ "cta": { "a": 20.8, "texto": "Comenta WEB" }
+}

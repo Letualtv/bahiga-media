@@ -1,0 +1,50 @@
+{
+ "portada": {
+  "img": "assets/g1.jpg",
+  "l1": "¿Y LA",
+  "l2": "CONTRASEÑA?"
+ },
+ "llamada": {
+  "quien": "Soporte",
+  "mensajes": [
+   [
+    "el",
+    "¿Quién te hizo la web?"
+   ],
+   [
+    "ella",
+    "Mi sobrino."
+   ],
+   [
+    "el",
+    "¿Y dónde está tu sobrino?"
+   ],
+   [
+    "ella",
+    "En Australia."
+   ]
+  ],
+  "sello": "SIN ACCESO|DESDE 2019"
+ },
+ "giro": {
+  "img": "assets/g2.jpg",
+  "l1": "Tu web es tuya.",
+  "l2": "Las claves, también.",
+  "sub": "El dominio y el acceso, siempre a tu nombre."
+ },
+ "valor": {
+  "titulo": "Comprueba hoy:",
+  "lineas": [
+   "Dominio a tu nombre.",
+   "Un usuario de administrador tuyo."
+  ],
+  "url": "bahiga.es"
+ },
+ "cierre": {
+  "grande": "Escribe WEB",
+  "sub": [
+   "y te ayudamos a",
+   "recuperar el acceso."
+  ]
+ }
+}

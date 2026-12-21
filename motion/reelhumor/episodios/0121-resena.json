@@ -1,0 +1,50 @@
+{
+ "portada": {
+  "img": "assets/g1.jpg",
+  "l1": "¿QUIÉN ES",
+  "l2": "MARTA G.?"
+ },
+ "llamada": {
+  "quien": "Su hija",
+  "mensajes": [
+   [
+    "el",
+    "Mamá, te han puesto una estrella."
+   ],
+   [
+    "ella",
+    "¿Cuándo?"
+   ],
+   [
+    "el",
+    "En marzo."
+   ],
+   [
+    "ella",
+    "¿De qué año?"
+   ]
+  ],
+  "sello": "SIN CONTESTAR|10 MESES"
+ },
+ "giro": {
+  "img": "assets/g2.jpg",
+  "l1": "Las reseñas",
+  "l2": "se contestan.",
+  "sub": "Quien va a ir lee también tu respuesta."
+ },
+ "valor": {
+  "titulo": "Esta semana:",
+  "lineas": [
+   "Abre tu ficha de Google",
+   "y contesta las pendientes."
+  ],
+  "url": "business.google.com"
+ },
+ "cierre": {
+  "grande": "Escribe GOOGLE",
+  "sub": [
+   "y te ayudamos",
+   "a contestarlas."
+  ]
+ }
+}

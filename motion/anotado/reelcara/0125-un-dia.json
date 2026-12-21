@@ -1,0 +1,53 @@
+{
+ "id": "0125-reel-un-dia",
+ "video": "media/crudo/0125-antonio-un-dia.mp4",
+ "ubicacion": "PRIEGO DE CÓRDOBA",
+ "nota": "Tiempos estimados. Cuando llegue el vídeo se ajustan los «a» de cada frase a la voz.",
+ "frases": [
+  {
+   "a": 0.3,
+   "texto": "Esto es lo que hago *un martes cualquiera.*"
+  },
+  {
+   "a": 3.4,
+   "texto": "Por la mañana, cambios en webs de clientes: un precio, una foto, un horario."
+  },
+  {
+   "a": 8.8,
+   "texto": "A mediodía reviso que las copias estén hechas y que todas las webs sigan en pie."
+  },
+  {
+   "a": 14.4,
+   "texto": "Y por la tarde, la web nueva de *un comercio de aquí.*"
+  },
+  {
+   "a": 18.6,
+   "texto": "¿Qué parte quieres ver más? Y si quieres la tuya, *comenta WEB.*",
+   "b": 25
+  }
+ ],
+ "tarjetas": [
+  {
+   "tipo": "nota",
+   "texto": "*9:00* Cambios de clientes",
+   "a": 3.6,
+   "b": 8.6
+  },
+  {
+   "tipo": "nota",
+   "texto": "*13:00* Copias y webs en pie",
+   "a": 9.0,
+   "b": 14.2
+  },
+  {
+   "tipo": "nota",
+   "texto": "*17:00* Una web nueva",
+   "a": 14.6,
+   "b": 18.4
+  }
+ ],
+ "cta": {
+  "a": 19.0,
+  "texto": "Comenta WEB"
+ }
+}

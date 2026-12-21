@@ -1,0 +1,55 @@
+{
+ "id": "0111-reel-llamadas",
+ "video": "media/crudo/0111-antonio-llamadas.mp4",
+ "ubicacion": "PRIEGO DE CÓRDOBA",
+ "nota": "Tiempos estimados. Cuando llegue el vídeo se ajustan los «a» de cada frase a la voz.",
+ "frases": [
+  {
+   "a": 0.3,
+   "texto": "Si tu teléfono suena mientras atiendes, *esa llamada se pierde.*"
+  },
+  {
+   "a": 4.4,
+   "texto": "Y casi nadie vuelve a llamar: busca el siguiente en Google."
+  },
+  {
+   "a": 8.6,
+   "texto": "Tres arreglos que no cuestan casi nada:"
+  },
+  {
+   "a": 11.0,
+   "texto": "WhatsApp en la web, para quien prefiere escribir;"
+  },
+  {
+   "a": 14.2,
+   "texto": "el horario claro, para que llamen *cuando puedes coger;*"
+  },
+  {
+   "a": 17.8,
+   "texto": "y un formulario que te llegue al móvil."
+  },
+  {
+   "a": 20.6,
+   "texto": "Comenta *WEB* y te digo cuál encaja en tu negocio. ¿Cuántas pierdes tú al día?",
+   "b": 27
+  }
+ ],
+ "tarjetas": [
+  {
+   "tipo": "nota",
+   "texto": "*4* llamadas perdidas esta mañana",
+   "a": 0.8,
+   "b": 4.2
+  },
+  {
+   "tipo": "nota",
+   "texto": "*1* WhatsApp · *2* Horario · *3* Formulario",
+   "a": 11.2,
+   "b": 20.4
+  }
+ ],
+ "cta": {
+  "a": 21.0,
+  "texto": "Comenta WEB"
+ }
+}

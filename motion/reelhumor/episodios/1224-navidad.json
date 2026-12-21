@@ -1,0 +1,50 @@
+{
+ "portada": {
+  "img": "assets/g1.jpg",
+  "l1": "¿ABRÍS",
+  "l2": "HOY?"
+ },
+ "llamada": {
+  "quien": "Cliente",
+  "mensajes": [
+   [
+    "el",
+    "Hola, ¿abrís hoy?"
+   ],
+   [
+    "el",
+    "Google dice que sí."
+   ],
+   [
+    "ella",
+    "Es 25 de diciembre."
+   ],
+   [
+    "el",
+    "Ya estoy en la puerta."
+   ]
+  ],
+  "sello": "LLAMADA Nº 9|DÍA DE NAVIDAD"
+ },
+ "giro": {
+  "img": "assets/g2.jpg",
+  "l1": "Google pone",
+  "l2": "lo que tú le dejas.",
+  "sub": "El horario de festivos se cambia en un minuto."
+ },
+ "valor": {
+  "titulo": "Antes de cada festivo:",
+  "lineas": [
+   "Ficha de Google → Editar perfil",
+   "→ Horario especial."
+  ],
+  "url": "business.google.com"
+ },
+ "cierre": {
+  "grande": "Escribe GOOGLE",
+  "sub": [
+   "en comentarios y te la dejamos",
+   "al día para todo el año."
+  ]
+ }
+}
