@@ -2751,10 +2751,22 @@
     "instagram",
     "facebook"
    ],
-   "estado": "pendiente",
+   "estado": "publicada",
    "tipo": "historia",
    "media": "media/historias/1222-horario-navidad.jpg",
-   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)",
+   "resultado": {
+    "instagram": {
+     "id": "18033053285696371",
+     "permalink": "https://www.instagram.com/stories/bahiga.estudio/4057789705491352172",
+     "hora": "2026-12-22T13:30:57.206Z"
+    },
+    "facebook": {
+     "id": "3114463682234471",
+     "hora": "2026-12-22T13:31:02.215Z"
+    }
+   },
+   "intentos": 1
   },
   {
    "id": "1224-historia-felices-fiestas",
