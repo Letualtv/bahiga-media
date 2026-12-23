@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T06:00:38.158Z",
+ "generado": "2026-12-23T06:00:35.316Z",
  "resumen_semana": {
   "publicaciones": 0,
   "nuevos_por_pieza": [],
@@ -9,7 +9,7 @@
  "instagram_cuenta": {
   "id": "17841430450985904",
   "followers_count": 59,
-  "follows_count": 120,
+  "follows_count": 121,
   "media_count": 40,
   "username": "bahiga.estudio"
  },
@@ -24,8 +24,8 @@
    "likes": 1,
    "comentarios": 0,
    "metricas": {
-    "reach": 11,
-    "views": 31,
+    "reach": 12,
+    "views": 32,
     "saved": 0,
     "shares": 0,
     "total_interactions": 1
@@ -726,7 +726,18 @@
    }
   }
  ],
- "instagram_historias_activas": [],
+ "instagram_historias_activas": [
+  {
+   "fecha": "2026-12-22T13:30:53+0000",
+   "metricas": {
+    "reach": 27,
+    "views": 34,
+    "replies": 0,
+    "navigation": 31,
+    "shares": 0
+   }
+  }
+ ],
  "instagram_cuenta_28d": {
   "data": [
    {
@@ -736,7 +747,7 @@
     "title": "Cuentas alcanzadas",
     "description": "Número de cuentas únicas que han visto tu contenido al menos una vez, incluidos los anuncios. El contenido incluye publicaciones, historias, reels, vídeos y vídeos en directo. El alcance es diferente de las impresiones, ya que estas pueden incluir varias visualizaciones del contenido por parte de las mismas cuentas. Esta métrica es una estimación y está en desarrollo.",
     "total_value": {
-     "value": 54
+     "value": 55
     }
    },
    {
@@ -746,7 +757,7 @@
     "title": "Visualizaciones",
     "description": "Número de veces que se ha reproducido o mostrado tu contenido, que incluye reels, publicaciones e historias.",
     "total_value": {
-     "value": 922
+     "value": 804
     }
    },
    {
@@ -756,7 +767,7 @@
     "title": "Cuentas con interacciones",
     "description": "Número de cuentas que han interactuado con tu contenido, incluido el de los anuncios. El contenido incluye publicaciones, historias, reels, vídeos y vídeos en directo. Las interacciones pueden incluir acciones, como Me gusta, comentarios, respuestas o veces que se ha guardado o compartido el contenido. Estas métricas son una estimación y están en desarrollo.",
     "total_value": {
-     "value": 7
+     "value": 6
     }
    },
    {
@@ -766,7 +777,7 @@
     "title": "Interacciones con el contenido",
     "description": "Número total de interacciones con tus publicaciones, historias, reels, vídeos y vídeos en directo, incluidas las interacciones con el contenido promocionado.",
     "total_value": {
-     "value": 23
+     "value": 16
     }
    },
    {
@@ -776,7 +787,7 @@
     "title": "Visitas al perfil",
     "description": "Número de veces que se ha visitado tu perfil.",
     "total_value": {
-     "value": 17
+     "value": 12
     }
    },
    {
@@ -786,15 +797,15 @@
     "title": "Toques en el enlace al sitio web",
     "description": "Número de veces que se ha tocado el enlace a tu sitio web.",
     "total_value": {
-     "value": 3
+     "value": 0
     }
    }
   ]
  },
  "facebook_pagina": {
   "name": "bahiga.es",
-  "followers_count": 7,
-  "fan_count": 7,
+  "followers_count": 8,
+  "fan_count": 8,
   "id": "1371169526080229"
  },
  "facebook_publicaciones": [
@@ -1040,9 +1051,7 @@
   }
  ],
  "facebook_28d": {
-  "page_total_media_view_unique": {
-   "error": "Page Insights is temporarily rate limited. Please try again later. (4)"
-  },
+  "page_total_media_view_unique": 6,
   "page_post_engagements": 0,
   "page_follows": 7
  }
