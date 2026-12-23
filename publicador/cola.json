@@ -2943,10 +2943,22 @@
     "instagram",
     "facebook"
    ],
-   "estado": "pendiente",
+   "estado": "publicada",
    "tipo": "historia",
    "media": "media/historias/1223-whatsapp-fiestas.jpg",
-   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)",
+   "resultado": {
+    "instagram": {
+     "id": "18097372817208107",
+     "permalink": "https://www.instagram.com/stories/bahiga.estudio/4058514345251779785",
+     "hora": "2026-12-23T13:30:41.625Z"
+    },
+    "facebook": {
+     "id": "2373837170033414",
+     "hora": "2026-12-23T13:30:46.483Z"
+    }
+   },
+   "intentos": 1
   },
   {
    "id": "1228-historia-cuenta-llamadas",
