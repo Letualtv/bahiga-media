@@ -1,72 +1,67 @@
 {
- "generado": "2026-12-22T06:00:41.892Z",
+ "generado": "2026-12-23T06:00:41.240Z",
  "cuentas": {
   "marcosrazzetti": {
    "nombre": "Marcos Razzetti",
    "bio": "→ Hago 600k/mes \n→ Escalé +403 negocios a 10-300k que hicieron +370M\n👇🏼Toca para que escalemos el tuyo",
-   "seguidores": 1098060,
-   "publicaciones": 3699,
+   "seguidores": 1098636,
+   "publicaciones": 3731,
    "publicaciones_7d": 30,
    "publicaciones_30d": 30,
-   "likes_medios": 49,
-   "comentarios_medios": 38,
+   "likes_medios": 30,
+   "comentarios_medios": 19,
    "por_tipo": {
     "Carrusel": {
-     "n": 23,
-     "likes": 39,
-     "comentarios": 31
+     "n": 28,
+     "likes": 31,
+     "comentarios": 20
     },
     "Reel": {
-     "n": 6,
-     "likes": 47,
-     "comentarios": 70
-    },
-    "Imagen": {
-     "n": 1,
-     "likes": 282,
-     "comentarios": 8
+     "n": 2,
+     "likes": 15,
+     "comentarios": 12
     }
    },
    "mejores": [
     {
-     "fecha": "2026-12-18",
-     "tipo": "Reel",
-     "likes": 120,
-     "comentarios": 373,
-     "texto": "Comenta 👉🏻 MANYCHAT",
-     "enlace": "https://www.instagram.com/reel/DhGB9XYBGDe/"
-    },
-    {
-     "fecha": "2026-12-19",
+     "fecha": "2026-12-22",
      "tipo": "Carrusel",
-     "likes": 123,
-     "comentarios": 332,
-     "texto": "Comenta 👉🏻 EQUIPO",
-     "enlace": "https://www.instagram.com/p/DhHNZH4Aq16/"
+     "likes": 334,
+     "comentarios": 104,
+     "texto": "Comenta 👉🏻 AUDIT",
+     "enlace": "https://www.instagram.com/p/DhRBm1lCBiI/"
     },
     {
-     "fecha": "2026-12-19",
+     "fecha": "2026-12-22",
      "tipo": "Carrusel",
-     "likes": 98,
-     "comentarios": 105,
-     "texto": "Comenta 👉🏻 PRESUPUESTO",
-     "enlace": "https://www.instagram.com/p/DhIZFbViDkn/"
+     "likes": 58,
+     "comentarios": 137,
+     "texto": "Comenta 👉🏻 CLAUDE",
+     "enlace": "https://www.instagram.com/p/DhQi_WPDDr4/"
     },
     {
-     "fecha": "2026-12-18",
-     "tipo": "Imagen",
-     "likes": 282,
-     "comentarios": 8,
-     "texto": "¿Quieres que escalemos tu coaching a 100k?",
-     "enlace": "https://www.instagram.com/p/DhG498-goAb/"
-    },
-    {
-     "fecha": "2026-12-21",
+     "fecha": "2026-12-22",
      "tipo": "Carrusel",
-     "likes": 155,
-     "comentarios": 35,
-     "texto": "Comenta 👉🏻 NEGOCIO",
-     "enlace": "https://www.instagram.com/p/DhMW6jxiJVW/"
+     "likes": 67,
+     "comentarios": 75,
+     "texto": "Comenta 👉🏻 MODO",
+     "enlace": "https://www.instagram.com/p/DhQtDffig1O/"
+    },
+    {
+     "fecha": "2026-12-23",
+     "tipo": "Carrusel",
+     "likes": 52,
+     "comentarios": 60,
+     "texto": "Comenta 👉🏻 CLAUDE",
+     "enlace": "https://www.instagram.com/p/DhRZtodirX5/"
+    },
+    {
+     "fecha": "2026-12-22",
+     "tipo": "Carrusel",
+     "likes": 60,
+     "comentarios": 52,
+     "texto": "Comenta 👉🏻 CLAUDE",
+     "enlace": "https://www.instagram.com/p/DhQYZwIiAF3/"
     }
    ],
    "historial": [
@@ -297,43 +292,47 @@
     {
      "fecha": "2026-12-22",
      "seguidores": 1098060
+    },
+    {
+     "fecha": "2026-12-23",
+     "seguidores": 1098636
     }
    ]
   },
   "julioiero": {
    "nombre": "Julioiero",
    "bio": "🧠 Le ayudo a tu empresa a tener más clientes de los que puedan atender\n🗽 Envíame un mensaje con \"Contacto2\" \n🎙️ @escueladenegociospodcast",
-   "seguidores": 488185,
-   "publicaciones": 2199,
-   "publicaciones_7d": 21,
+   "seguidores": 488411,
+   "publicaciones": 2203,
+   "publicaciones_7d": 23,
    "publicaciones_30d": 30,
-   "likes_medios": 882,
-   "comentarios_medios": 30,
+   "likes_medios": 798,
+   "comentarios_medios": 22,
    "por_tipo": {
-    "Carrusel": {
-     "n": 13,
-     "likes": 1302,
-     "comentarios": 36
-    },
     "Reel": {
-     "n": 17,
-     "likes": 560,
+     "n": 16,
+     "likes": 441,
      "comentarios": 26
+    },
+    "Carrusel": {
+     "n": 14,
+     "likes": 1205,
+     "comentarios": 18
     }
    },
    "mejores": [
     {
      "fecha": "2026-12-16",
      "tipo": "Carrusel",
-     "likes": 4571,
-     "comentarios": 122,
+     "likes": 4747,
+     "comentarios": 125,
      "texto": "Estás más cerca de tu objetivo...\n.\n.\n.\n.\n #emprendimiento #crecimiento #motivación #negocios",
      "enlace": "https://www.instagram.com/p/DhBQ5IDjem5/"
     },
     {
      "fecha": "2026-12-14",
      "tipo": "Carrusel",
-     "likes": 4620,
+     "likes": 4647,
      "comentarios": 12,
      "texto": "Hoy es un día menos para cumplir tus sueños...\n\n.\n.\n.\n.\n #crecimiento #vendermas #motivación #emprendimiento",
      "enlace": "https://www.instagram.com/p/Dg6O43Mo9q1/"
@@ -341,26 +340,26 @@
     {
      "fecha": "2026-12-20",
      "tipo": "Reel",
-     "likes": 2312,
-     "comentarios": 72,
+     "likes": 2420,
+     "comentarios": 74,
      "texto": "😎 hasta Jesús el niño Dios es Capricornio JAAJAJA \n\n.\n.\n.\n#emprendimiento #julioiero #motivación #capricórnio #capricornio",
      "enlace": "https://www.instagram.com/reel/DhLstiktbiY/"
     },
     {
-     "fecha": "2026-12-12",
-     "tipo": "Carrusel",
-     "likes": 1533,
-     "comentarios": 254,
-     "texto": "Envíale estos hooks a tu equipo 😎\n.\n.\n.\n#julioiero #tsunamideventas #vendermas #ventas #emprendimiento #inteligenciaartificial #IA",
-     "enlace": "https://www.instagram.com/p/Dg3dUzPGPAe/"
-    },
-    {
      "fecha": "2026-12-18",
      "tipo": "Carrusel",
-     "likes": 1673,
+     "likes": 1751,
      "comentarios": 3,
      "texto": "Cuando te unes con las personas correctas, lo pueden lograr todo. 🥹\n.\n.\n.\n.\n #motivación #emprendimiento #ReflexionesDiarias",
      "enlace": "https://www.instagram.com/p/DhEefAYCSMO/"
+    },
+    {
+     "fecha": "2026-12-23",
+     "tipo": "Carrusel",
+     "likes": 1222,
+     "comentarios": 24,
+     "texto": "Cuánto tiempo te está llevando facturar $1,000 doláres?\n\n.\n.\n..\n.\n.#mentalidad #ReflexionesDiarias #luisitocomunica #julioiero",
+     "enlace": "https://www.instagram.com/p/DhRS7FzDSqf/"
     }
    ],
    "historial": [
@@ -591,6 +590,10 @@
     {
      "fecha": "2026-12-22",
      "seguidores": 488185
+    },
+    {
+     "fecha": "2026-12-23",
+     "seguidores": 488411
     }
    ]
   }
