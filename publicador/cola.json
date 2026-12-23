@@ -2538,8 +2538,21 @@
     "media/1223-antes-de-cerrar-7.jpg"
    ],
    "texto": "Antes de cerrar el año, cinco cosas que revisar en tu web. Se miran en diez minutos.\n\n1. El horario de festivos en tu ficha de Google.\n2. Que se pueda llamar con un toque.\n3. Los precios de 2027.\n4. Fotos de este año.\n5. Cuándo se hizo la última copia de seguridad.\n\nLos negocios del carrusel son ejemplos inventados.\n\nGuárdalo para enero. Y si alguna no sabes cambiarla, escribe WEB en comentarios y te digo cómo.\n\n#ComerciosDeCórdoba #PáginaWeb #Pymes",
-   "estado": "pendiente",
-   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
+   "estado": "publicada",
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)",
+   "resultado": {
+    "instagram": {
+     "id": "18134063173880837",
+     "permalink": "https://www.instagram.com/p/DhTcJwHpCrD/",
+     "hora": "2026-12-23T20:02:37.993Z"
+    },
+    "facebook": {
+     "id": "1371169526080229_122135514819501320",
+     "permalink": "https://www.facebook.com/1371169526080229_122135514819501320",
+     "hora": "2026-12-23T20:02:53.513Z"
+    }
+   },
+   "intentos": 1
   },
   {
    "id": "1224-reel-panadera-navidad",
