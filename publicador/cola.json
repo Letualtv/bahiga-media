@@ -2788,10 +2788,22 @@
     "instagram",
     "facebook"
    ],
-   "estado": "pendiente",
+   "estado": "publicada",
    "tipo": "historia",
    "media": "media/historias/1224-felices-fiestas.jpg",
-   "aprobada": "Antonio, 21/12/2026 (versión con foto de Priego)"
+   "aprobada": "Antonio, 21/12/2026 (versión con foto de Priego)",
+   "resultado": {
+    "instagram": {
+     "id": "18425734456087451",
+     "permalink": "https://www.instagram.com/stories/bahiga.estudio/4059239136167105225",
+     "hora": "2026-12-24T13:30:52.019Z"
+    },
+    "facebook": {
+     "id": "1518307663738102",
+     "hora": "2026-12-24T13:30:57.212Z"
+    }
+   },
+   "intentos": 1
   },
   {
    "id": "1226-historia-fotos",
