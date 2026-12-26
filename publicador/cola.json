@@ -2812,10 +2812,22 @@
     "instagram",
     "facebook"
    ],
-   "estado": "pendiente",
+   "estado": "publicada",
    "tipo": "historia",
    "media": "media/historias/1226-fotos.jpg",
-   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)",
+   "resultado": {
+    "instagram": {
+     "id": "17944127640409858",
+     "permalink": "https://www.instagram.com/stories/bahiga.estudio/4060688731174044026",
+     "hora": "2026-12-26T13:30:48.579Z"
+    },
+    "facebook": {
+     "id": "1458689923087821",
+     "hora": "2026-12-26T13:30:53.245Z"
+    }
+   },
+   "intentos": 1
   },
   {
    "id": "1229-historia-precios-2027",
