@@ -3159,8 +3159,21 @@
     "media/1226-chatbot-7.jpg"
    ],
    "texto": "Chatbot de WhatsApp para tu negocio: lo que te escriben cuando ya has cerrado tiene respuesta.\n\nContesta con tus horarios, tus precios y tu agenda, y si hace falta consulta tu ERP o tu CRM. Lo que no sabe te lo pasa a ti con la conversación entera. Ya tenemos más de 20 chatbots y agentes funcionando.\n\nLos negocios del carrusel son ejemplos.\n\nEnvíaselo a quien contesta el WhatsApp en tu negocio. Y si quieres saber si te compensa, comenta IA.\n\n#InteligenciaArtificial #PymesCórdoba #Automatización",
-   "estado": "pendiente",
-   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
+   "estado": "publicada",
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)",
+   "resultado": {
+    "instagram": {
+     "id": "18124178882046642",
+     "permalink": "https://www.instagram.com/p/DhbKhLvjfcq/",
+     "hora": "2026-12-26T20:02:23.629Z"
+    },
+    "facebook": {
+     "id": "1371169526080229_122136187005501320",
+     "permalink": "https://www.facebook.com/1371169526080229_122136187005501320",
+     "hora": "2026-12-26T20:02:34.113Z"
+    }
+   },
+   "intentos": 1
   },
   {
    "id": "1230-ia-2026",
