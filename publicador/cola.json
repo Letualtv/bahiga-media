@@ -3407,10 +3407,22 @@
     "instagram",
     "facebook"
    ],
-   "estado": "pendiente",
+   "estado": "publicada",
    "tipo": "historia",
    "media": "media/historias/1227-desde-priego.jpg",
-   "aprobada": "Antonio, 21/12/2026 (versión con foto de Priego)"
+   "aprobada": "Antonio, 21/12/2026 (versión con foto de Priego)",
+   "resultado": {
+    "instagram": {
+     "id": "17919614127282054",
+     "permalink": "https://www.instagram.com/stories/bahiga.estudio/4061413449845823205",
+     "hora": "2026-12-27T13:30:51.153Z"
+    },
+    "facebook": {
+     "id": "1685995166547663",
+     "hora": "2026-12-27T13:30:56.519Z"
+    }
+   },
+   "intentos": 1
   }
  ]
 }
