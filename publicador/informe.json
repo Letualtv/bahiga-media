@@ -1,12 +1,17 @@
 {
- "generado": "2026-12-26T06:00:39.054Z",
+ "generado": "2026-12-27T06:00:39.486Z",
  "resumen_semana": {
-  "publicaciones": 1,
+  "publicaciones": 2,
   "nuevos_por_pieza": [
+   {
+    "enlace": "https://www.instagram.com/p/DhbKhLvjfcq/",
+    "compartidos_mas_guardados": 0,
+    "alcance": 10
+   },
    {
     "enlace": "https://www.instagram.com/p/DhTcJwHpCrD/",
     "compartidos_mas_guardados": 0,
-    "alcance": 11
+    "alcance": 12
    }
   ],
   "compartidos_mas_guardados_total": 0,
@@ -16,10 +21,27 @@
   "id": "17841430450985904",
   "followers_count": 59,
   "follows_count": 121,
-  "media_count": 41,
+  "media_count": 42,
   "username": "bahiga.estudio"
  },
  "instagram_publicaciones": [
+  {
+   "id": "18124178882046642",
+   "fecha": "2026-12-26T20:02:19+0000",
+   "tipo": "FEED",
+   "formato": "CAROUSEL_ALBUM",
+   "enlace": "https://www.instagram.com/p/DhbKhLvjfcq/",
+   "texto": "Chatbot de WhatsApp para tu negocio: lo que te escriben cuando ya has cerrado tiene respuesta.\n\nContesta con tus horario",
+   "likes": 1,
+   "comentarios": 0,
+   "metricas": {
+    "reach": 10,
+    "views": 30,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1
+   }
+  },
   {
    "id": "18134063173880837",
    "fecha": "2026-12-23T20:02:30+0000",
@@ -30,8 +52,8 @@
    "likes": 1,
    "comentarios": 0,
    "metricas": {
-    "reach": 11,
-    "views": 41,
+    "reach": 12,
+    "views": 42,
     "saved": 0,
     "shares": 0,
     "total_interactions": 1
@@ -749,7 +771,18 @@
    }
   }
  ],
- "instagram_historias_activas": [],
+ "instagram_historias_activas": [
+  {
+   "fecha": "2026-12-26T13:30:44+0000",
+   "metricas": {
+    "reach": 20,
+    "views": 24,
+    "replies": 0,
+    "navigation": 22,
+    "shares": 0
+   }
+  }
+ ],
  "instagram_cuenta_28d": {
   "data": [
    {
@@ -759,7 +792,7 @@
     "title": "Cuentas alcanzadas",
     "description": "Número de cuentas únicas que han visto tu contenido al menos una vez, incluidos los anuncios. El contenido incluye publicaciones, historias, reels, vídeos y vídeos en directo. El alcance es diferente de las impresiones, ya que estas pueden incluir varias visualizaciones del contenido por parte de las mismas cuentas. Esta métrica es una estimación y está en desarrollo.",
     "total_value": {
-     "value": 46
+     "value": 45
     }
    },
    {
@@ -769,7 +802,7 @@
     "title": "Visualizaciones",
     "description": "Número de veces que se ha reproducido o mostrado tu contenido, que incluye reels, publicaciones e historias.",
     "total_value": {
-     "value": 644
+     "value": 646
     }
    },
    {
@@ -789,7 +822,7 @@
     "title": "Interacciones con el contenido",
     "description": "Número total de interacciones con tus publicaciones, historias, reels, vídeos y vídeos en directo, incluidas las interacciones con el contenido promocionado.",
     "total_value": {
-     "value": 7
+     "value": 6
     }
    },
    {
@@ -799,7 +832,7 @@
     "title": "Visitas al perfil",
     "description": "Número de veces que se ha visitado tu perfil.",
     "total_value": {
-     "value": 14
+     "value": 12
     }
    },
    {
@@ -821,6 +854,14 @@
   "id": "1371169526080229"
  },
  "facebook_publicaciones": [
+  {
+   "fecha": "2026-12-26T20:02:31+0000",
+   "enlace": "https://www.facebook.com/122115932253501320/posts/122136187005501320",
+   "texto": "Chatbot de WhatsApp para tu negocio: lo que te escriben cuando ya has cerrado tiene respuesta.\n\nContesta con tus horario",
+   "reacciones": 0,
+   "comentarios": 0,
+   "compartidos": 0
+  },
   {
    "fecha": "2026-12-23T20:02:49+0000",
    "enlace": "https://www.facebook.com/122115932253501320/posts/122135514819501320",
@@ -1049,14 +1090,6 @@
    "fecha": "2026-10-30T20:01:32+0000",
    "enlace": "https://www.facebook.com/reel/1147942114634222/",
    "texto": "«Le llamamos de Google. Su ficha va a desaparecer.»\n\nEs la séptima llamada esta semana, y siempre piden lo mismo: un pag",
-   "reacciones": 0,
-   "comentarios": 0,
-   "compartidos": 0
-  },
-  {
-   "fecha": "2026-10-29T17:30:32+0000",
-   "enlace": "https://www.facebook.com/reel/1724859829207227/",
-   "texto": "¿Cuántas llamadas pierdes al día mientras atiendes a otro cliente?\n\nDesde el 28 de diciembre, las grandes empresas y las",
    "reacciones": 0,
    "comentarios": 0,
    "compartidos": 0
