@@ -1,17 +1,17 @@
 {
- "generado": "2026-12-28T06:00:37.983Z",
+ "generado": "2026-12-28T16:30:26.504Z",
  "resumen_semana": {
   "publicaciones": 2,
   "nuevos_por_pieza": [
    {
     "enlace": "https://www.instagram.com/p/DhbKhLvjfcq/",
     "compartidos_mas_guardados": 0,
-    "alcance": 15
+    "alcance": 16
    },
    {
     "enlace": "https://www.instagram.com/p/DhTcJwHpCrD/",
     "compartidos_mas_guardados": 0,
-    "alcance": 12
+    "alcance": 13
    }
   ],
   "compartidos_mas_guardados_total": 0,
@@ -35,8 +35,8 @@
    "likes": 1,
    "comentarios": 0,
    "metricas": {
-    "reach": 15,
-    "views": 41,
+    "reach": 16,
+    "views": 42,
     "saved": 0,
     "shares": 0,
     "total_interactions": 1
@@ -52,8 +52,8 @@
    "likes": 1,
    "comentarios": 0,
    "metricas": {
-    "reach": 12,
-    "views": 42,
+    "reach": 13,
+    "views": 44,
     "saved": 0,
     "shares": 0,
     "total_interactions": 1
@@ -773,12 +773,12 @@
  ],
  "instagram_historias_activas": [
   {
-   "fecha": "2026-12-27T13:30:48+0000",
+   "fecha": "2026-12-28T13:30:34+0000",
    "metricas": {
-    "reach": 21,
-    "views": 31,
+    "reach": 13,
+    "views": 15,
     "replies": 0,
-    "navigation": 23,
+    "navigation": 13,
     "shares": 0
    }
   }
@@ -802,7 +802,7 @@
     "title": "Visualizaciones",
     "description": "Número de veces que se ha reproducido o mostrado tu contenido, que incluye reels, publicaciones e historias.",
     "total_value": {
-     "value": 661
+     "value": 652
     }
    },
    {
@@ -812,7 +812,7 @@
     "title": "Cuentas con interacciones",
     "description": "Número de cuentas que han interactuado con tu contenido, incluido el de los anuncios. El contenido incluye publicaciones, historias, reels, vídeos y vídeos en directo. Las interacciones pueden incluir acciones, como Me gusta, comentarios, respuestas o veces que se ha guardado o compartido el contenido. Estas métricas son una estimación y están en desarrollo.",
     "total_value": {
-     "value": 3
+     "value": 4
     }
    },
    {
@@ -822,7 +822,7 @@
     "title": "Interacciones con el contenido",
     "description": "Número total de interacciones con tus publicaciones, historias, reels, vídeos y vídeos en directo, incluidas las interacciones con el contenido promocionado.",
     "total_value": {
-     "value": 7
+     "value": 9
     }
    },
    {
@@ -1096,7 +1096,7 @@
   }
  ],
  "facebook_28d": {
-  "page_total_media_view_unique": 4,
+  "page_total_media_view_unique": 2,
   "page_post_engagements": 0,
   "page_follows": 8
  }
