@@ -3048,10 +3048,22 @@
     "instagram",
     "facebook"
    ],
-   "estado": "pendiente",
+   "estado": "publicada",
    "tipo": "historia",
    "media": "media/historias/1230-resumen-ia.jpg",
-   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)",
+   "resultado": {
+    "instagram": {
+     "id": "18103185638660987",
+     "permalink": "https://www.instagram.com/stories/bahiga.estudio/4063587771051021235",
+     "hora": "2026-12-30T13:30:39.366Z"
+    },
+    "facebook": {
+     "id": "1092608607177044",
+     "hora": "2026-12-30T13:30:43.803Z"
+    }
+   },
+   "intentos": 1
   },
   {
    "id": "0102-historia-200-llamadas",
