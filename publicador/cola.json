@@ -3237,8 +3237,21 @@
     "media/1230-ia-2026-7.jpg"
    ],
    "texto": "Inteligencia artificial en negocios reales: lo que ya hace por nuestros clientes en 2026.\n\nMás de 20 chatbots y agentes en marcha. Unas 200 llamadas al día atendidas entre todos. Más de 300 correos diarios clasificados en empresas de hasta 90 trabajadores. Facturas y compras que ya no se teclean. Todo conectado por API y MCP a los ERP y CRM de cada cliente.\n\n¿Qué quieres quitarte de encima en 2027? Dímelo en comentarios y te digo si se puede automatizar.\n\n#InteligenciaArtificial #PymesCórdoba #Automatización",
-   "estado": "pendiente",
-   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
+   "estado": "publicada",
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)",
+   "resultado": {
+    "instagram": {
+     "id": "18069862406527570",
+     "permalink": "https://www.instagram.com/p/Dhlds9pjYvB/",
+     "hora": "2026-12-30T20:02:28.435Z"
+    },
+    "facebook": {
+     "id": "1371169526080229_122137106691501320",
+     "permalink": "https://www.facebook.com/1371169526080229_122137106691501320",
+     "hora": "2026-12-30T20:02:38.034Z"
+    }
+   },
+   "intentos": 1
   },
   {
    "id": "0102-agente-voz",
