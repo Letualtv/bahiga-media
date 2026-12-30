@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T06:00:44.320Z",
+ "generado": "2026-12-30T06:00:39.714Z",
  "resumen_semana": {
   "publicaciones": 2,
   "nuevos_por_pieza": [
@@ -36,7 +36,7 @@
    "comentarios": 0,
    "metricas": {
     "reach": 17,
-    "views": 45,
+    "views": 53,
     "saved": 0,
     "shares": 0,
     "total_interactions": 1
@@ -773,12 +773,12 @@
  ],
  "instagram_historias_activas": [
   {
-   "fecha": "2026-12-28T13:30:34+0000",
+   "fecha": "2026-12-29T13:30:50+0000",
    "metricas": {
     "reach": 20,
-    "views": 24,
+    "views": 23,
     "replies": 0,
-    "navigation": 21,
+    "navigation": 20,
     "shares": 0
    }
   }
@@ -802,7 +802,7 @@
     "title": "Visualizaciones",
     "description": "Número de veces que se ha reproducido o mostrado tu contenido, que incluye reels, publicaciones e historias.",
     "total_value": {
-     "value": 666
+     "value": 667
     }
    },
    {
@@ -1098,8 +1098,6 @@
  "facebook_28d": {
   "page_total_media_view_unique": 2,
   "page_post_engagements": 0,
-  "page_follows": {
-   "error": "Page Insights is temporarily rate limited. Please try again later. (4)"
-  }
+  "page_follows": 8
  }
 }
