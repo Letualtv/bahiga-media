@@ -1,17 +1,17 @@
 {
- "generado": "2026-12-30T06:00:39.714Z",
+ "generado": "2026-12-31T06:00:42.210Z",
  "resumen_semana": {
   "publicaciones": 2,
   "nuevos_por_pieza": [
    {
+    "enlace": "https://www.instagram.com/p/Dhlds9pjYvB/",
+    "compartidos_mas_guardados": 0,
+    "alcance": 8
+   },
+   {
     "enlace": "https://www.instagram.com/p/DhbKhLvjfcq/",
     "compartidos_mas_guardados": 0,
     "alcance": 17
-   },
-   {
-    "enlace": "https://www.instagram.com/p/DhTcJwHpCrD/",
-    "compartidos_mas_guardados": 0,
-    "alcance": 13
    }
   ],
   "compartidos_mas_guardados_total": 0,
@@ -21,10 +21,27 @@
   "id": "17841430450985904",
   "followers_count": 59,
   "follows_count": 121,
-  "media_count": 42,
+  "media_count": 43,
   "username": "bahiga.estudio"
  },
  "instagram_publicaciones": [
+  {
+   "id": "18069862406527570",
+   "fecha": "2026-12-30T20:02:24+0000",
+   "tipo": "FEED",
+   "formato": "CAROUSEL_ALBUM",
+   "enlace": "https://www.instagram.com/p/Dhlds9pjYvB/",
+   "texto": "Inteligencia artificial en negocios reales: lo que ya hace por nuestros clientes en 2026.\n\nMás de 20 chatbots y agentes ",
+   "likes": 0,
+   "comentarios": 0,
+   "metricas": {
+    "reach": 8,
+    "views": 23,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "18124178882046642",
    "fecha": "2026-12-26T20:02:19+0000",
@@ -773,12 +790,12 @@
  ],
  "instagram_historias_activas": [
   {
-   "fecha": "2026-12-29T13:30:50+0000",
+   "fecha": "2026-12-30T13:30:36+0000",
    "metricas": {
-    "reach": 20,
-    "views": 23,
+    "reach": 19,
+    "views": 20,
     "replies": 0,
-    "navigation": 20,
+    "navigation": 19,
     "shares": 0
    }
   }
@@ -832,7 +849,7 @@
     "title": "Visitas al perfil",
     "description": "Número de veces que se ha visitado tu perfil.",
     "total_value": {
-     "value": 12
+     "value": 13
     }
    },
    {
@@ -842,7 +859,7 @@
     "title": "Toques en el enlace al sitio web",
     "description": "Número de veces que se ha tocado el enlace a tu sitio web.",
     "total_value": {
-     "value": 0
+     "value": 1
     }
    }
   ]
@@ -854,6 +871,14 @@
   "id": "1371169526080229"
  },
  "facebook_publicaciones": [
+  {
+   "fecha": "2026-12-30T20:02:35+0000",
+   "enlace": "https://www.facebook.com/122115932253501320/posts/122137106691501320",
+   "texto": "Inteligencia artificial en negocios reales: lo que ya hace por nuestros clientes en 2026.\n\nMás de 20 chatbots y agentes ",
+   "reacciones": 0,
+   "comentarios": 0,
+   "compartidos": 0
+  },
   {
    "fecha": "2026-12-26T20:02:31+0000",
    "enlace": "https://www.facebook.com/122115932253501320/posts/122136187005501320",
@@ -1082,14 +1107,6 @@
    "fecha": "2026-11-01T20:02:11+0000",
    "enlace": "https://www.facebook.com/122115932253501320/posts/122118762591501320",
    "texto": "¿Está bien tu web? Compruébalo en 5 minutos, desde el móvil.\n\nNueve cosas que puedes mirar tú mismo:\n1. Carga rápido en ",
-   "reacciones": 0,
-   "comentarios": 0,
-   "compartidos": 0
-  },
-  {
-   "fecha": "2026-10-30T20:01:32+0000",
-   "enlace": "https://www.facebook.com/reel/1147942114634222/",
-   "texto": "«Le llamamos de Google. Su ficha va a desaparecer.»\n\nEs la séptima llamada esta semana, y siempre piden lo mismo: un pag",
    "reacciones": 0,
    "comentarios": 0,
    "compartidos": 0
