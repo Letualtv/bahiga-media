@@ -2868,10 +2868,22 @@
     "instagram",
     "facebook"
    ],
-   "estado": "pendiente",
+   "estado": "publicada",
    "tipo": "historia",
    "media": "media/historias/1231-feliz-2027.jpg",
-   "aprobada": "Antonio, 21/12/2026 (versión con foto de Priego)"
+   "aprobada": "Antonio, 21/12/2026 (versión con foto de Priego)",
+   "resultado": {
+    "instagram": {
+     "id": "18655002985035691",
+     "permalink": "https://www.instagram.com/stories/bahiga.estudio/4064312503613102524",
+     "hora": "2026-12-31T13:30:45.513Z"
+    },
+    "facebook": {
+     "id": "4171001019867882",
+     "hora": "2026-12-31T13:30:52.063Z"
+    }
+   },
+   "intentos": 1
   },
   {
    "id": "0102-historia-desde-390",
