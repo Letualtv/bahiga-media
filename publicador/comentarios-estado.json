@@ -1,5 +1,7 @@
 {
- "ultima_pasada": "2026-12-31T03:40:34.317Z",
- "errores": [],
+ "ultima_pasada": "2026-12-31T03:50:51.377Z",
+ "errores": [
+  "Facebook: fetch failed"
+ ],
  "encontrados": 0
 }
