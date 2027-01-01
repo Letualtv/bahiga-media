@@ -1,12 +1,12 @@
 {
- "generado": "2026-12-31T06:00:42.210Z",
+ "generado": "2027-01-01T06:00:45.829Z",
  "resumen_semana": {
   "publicaciones": 2,
   "nuevos_por_pieza": [
    {
     "enlace": "https://www.instagram.com/p/Dhlds9pjYvB/",
     "compartidos_mas_guardados": 0,
-    "alcance": 8
+    "alcance": 10
    },
    {
     "enlace": "https://www.instagram.com/p/DhbKhLvjfcq/",
@@ -35,8 +35,8 @@
    "likes": 0,
    "comentarios": 0,
    "metricas": {
-    "reach": 8,
-    "views": 23,
+    "reach": 10,
+    "views": 27,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
@@ -69,8 +69,8 @@
    "likes": 1,
    "comentarios": 0,
    "metricas": {
-    "reach": 13,
-    "views": 44,
+    "reach": 14,
+    "views": 45,
     "saved": 0,
     "shares": 0,
     "total_interactions": 1
@@ -790,12 +790,12 @@
  ],
  "instagram_historias_activas": [
   {
-   "fecha": "2026-12-30T13:30:36+0000",
+   "fecha": "2026-12-31T13:30:42+0000",
    "metricas": {
-    "reach": 19,
-    "views": 20,
+    "reach": 18,
+    "views": 23,
     "replies": 0,
-    "navigation": 19,
+    "navigation": 18,
     "shares": 0
    }
   }
@@ -809,7 +809,7 @@
     "title": "Cuentas alcanzadas",
     "description": "Número de cuentas únicas que han visto tu contenido al menos una vez, incluidos los anuncios. El contenido incluye publicaciones, historias, reels, vídeos y vídeos en directo. El alcance es diferente de las impresiones, ya que estas pueden incluir varias visualizaciones del contenido por parte de las mismas cuentas. Esta métrica es una estimación y está en desarrollo.",
     "total_value": {
-     "value": 46
+     "value": 47
     }
    },
    {
@@ -819,7 +819,7 @@
     "title": "Visualizaciones",
     "description": "Número de veces que se ha reproducido o mostrado tu contenido, que incluye reels, publicaciones e historias.",
     "total_value": {
-     "value": 667
+     "value": 665
     }
    },
    {
@@ -839,7 +839,7 @@
     "title": "Interacciones con el contenido",
     "description": "Número total de interacciones con tus publicaciones, historias, reels, vídeos y vídeos en directo, incluidas las interacciones con el contenido promocionado.",
     "total_value": {
-     "value": 9
+     "value": 10
     }
    },
    {
@@ -849,7 +849,7 @@
     "title": "Visitas al perfil",
     "description": "Número de veces que se ha visitado tu perfil.",
     "total_value": {
-     "value": 13
+     "value": 14
     }
    },
    {
@@ -876,7 +876,7 @@
    "enlace": "https://www.facebook.com/122115932253501320/posts/122137106691501320",
    "texto": "Inteligencia artificial en negocios reales: lo que ya hace por nuestros clientes en 2026.\n\nMás de 20 chatbots y agentes ",
    "reacciones": 0,
-   "comentarios": 0,
+   "comentarios": 1,
    "compartidos": 0
   },
   {
@@ -1113,7 +1113,7 @@
   }
  ],
  "facebook_28d": {
-  "page_total_media_view_unique": 2,
+  "page_total_media_view_unique": 3,
   "page_post_engagements": 0,
   "page_follows": 8
  }
