@@ -3084,10 +3084,22 @@
     "instagram",
     "facebook"
    ],
-   "estado": "pendiente",
+   "estado": "publicada",
    "tipo": "historia",
    "media": "media/historias/0102-200-llamadas.jpg",
-   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)"
+   "aprobada": "Antonio, 21/12/2026 (plan semanas 1 a 6)",
+   "resultado": {
+    "instagram": {
+     "id": "18105362189099960",
+     "permalink": "https://www.instagram.com/stories/bahiga.estudio/4065762037174402630",
+     "hora": "2027-01-02T13:30:43.110Z"
+    },
+    "facebook": {
+     "id": "1648090180666662",
+     "hora": "2027-01-02T13:30:48.650Z"
+    }
+   },
+   "intentos": 1
   },
   {
    "id": "0104-historia-quita-navidad",
