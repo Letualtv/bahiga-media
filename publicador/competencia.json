@@ -1,72 +1,72 @@
 {
- "generado": "2027-01-01T06:00:28.671Z",
+ "generado": "2027-01-02T06:00:38.415Z",
  "cuentas": {
   "marcosrazzetti": {
    "nombre": "Marcos Razzetti",
    "bio": "→ Hago 600k/mes \n→ Escalé +403 negocios a 10-300k que hicieron +370M\n👇🏼Toca para que escalemos el tuyo",
-   "seguidores": 1103953,
-   "publicaciones": 3931,
+   "seguidores": 1104654,
+   "publicaciones": 3938,
    "publicaciones_7d": 30,
    "publicaciones_30d": 30,
-   "likes_medios": 44,
-   "comentarios_medios": 18,
+   "likes_medios": 36,
+   "comentarios_medios": 10,
    "por_tipo": {
     "Reel": {
-     "n": 7,
-     "likes": 16,
-     "comentarios": 3
+     "n": 13,
+     "likes": 22,
+     "comentarios": 2
+    },
+    "Carrusel": {
+     "n": 16,
+     "likes": 50,
+     "comentarios": 18
     },
     "Imagen": {
      "n": 1,
-     "likes": 10,
+     "likes": 12,
      "comentarios": 0
-    },
-    "Carrusel": {
-     "n": 22,
-     "likes": 55,
-     "comentarios": 24
     }
    },
    "mejores": [
     {
      "fecha": "2026-12-30",
      "tipo": "Carrusel",
-     "likes": 431,
-     "comentarios": 113,
+     "likes": 465,
+     "comentarios": 127,
      "texto": "Comenta 👉🏻 HISTORIAS",
      "enlace": "https://www.instagram.com/p/DhlQQ4HjvY5/"
     },
     {
      "fecha": "2026-12-30",
      "tipo": "Carrusel",
-     "likes": 192,
-     "comentarios": 107,
-     "texto": "Comenta 👉🏻 EQUIPO",
-     "enlace": "https://www.instagram.com/p/Dhjbb_JDH0J/"
-    },
-    {
-     "fecha": "2026-12-30",
-     "tipo": "Carrusel",
-     "likes": 116,
-     "comentarios": 58,
-     "texto": "Comenta 👉🏻 TTV",
-     "enlace": "https://www.instagram.com/p/DhjlggjCtyt/"
-    },
-    {
-     "fecha": "2026-12-30",
-     "tipo": "Carrusel",
-     "likes": 67,
-     "comentarios": 66,
-     "texto": "Comenta 👉🏻 EQUIPO",
-     "enlace": "https://www.instagram.com/p/DhjpEBQiunC/"
-    },
-    {
-     "fecha": "2026-12-30",
-     "tipo": "Carrusel",
-     "likes": 41,
-     "comentarios": 46,
+     "likes": 44,
+     "comentarios": 52,
      "texto": "Comenta 👉🏻 EMBUDO",
      "enlace": "https://www.instagram.com/p/DhkxB8xjcP4/"
+    },
+    {
+     "fecha": "2026-12-31",
+     "tipo": "Reel",
+     "likes": 134,
+     "comentarios": 21,
+     "texto": "",
+     "enlace": "https://www.instagram.com/reel/DhoON5QT1Ps/"
+    },
+    {
+     "fecha": "2026-12-30",
+     "tipo": "Carrusel",
+     "likes": 71,
+     "comentarios": 25,
+     "texto": "Comenta 👉🏻 DIFERENTE",
+     "enlace": "https://www.instagram.com/p/DhlFqAHDTDq/"
+    },
+    {
+     "fecha": "2026-12-30",
+     "tipo": "Carrusel",
+     "likes": 37,
+     "comentarios": 30,
+     "texto": "Comenta 👉🏻 ROAS",
+     "enlace": "https://www.instagram.com/p/Dhld04AjgqG/"
     }
    ],
    "historial": [
@@ -337,32 +337,36 @@
     {
      "fecha": "2027-01-01",
      "seguidores": 1103953
+    },
+    {
+     "fecha": "2027-01-02",
+     "seguidores": 1104654
     }
    ]
   },
   "julioiero": {
    "nombre": "Julioiero",
    "bio": "🧠 Le ayudo a tu empresa a tener más clientes de los que puedan atender\n🗽 Envíame un mensaje con \"Contacto2\" \n🎙️ @escueladenegociospodcast",
-   "seguidores": 490305,
-   "publicaciones": 2225,
-   "publicaciones_7d": 20,
+   "seguidores": 490383,
+   "publicaciones": 2224,
+   "publicaciones_7d": 19,
    "publicaciones_30d": 30,
-   "likes_medios": 5574,
-   "comentarios_medios": 16,
+   "likes_medios": 5842,
+   "comentarios_medios": 17,
    "por_tipo": {
     "Reel": {
-     "n": 20,
-     "likes": 8086,
-     "comentarios": 21
+     "n": 19,
+     "likes": 8882,
+     "comentarios": 23
     },
     "Carrusel": {
-     "n": 8,
-     "likes": 514,
+     "n": 9,
+     "likes": 564,
      "comentarios": 7
     },
     "Imagen": {
      "n": 2,
-     "likes": 694,
+     "likes": 721,
      "comentarios": 5
     }
    },
@@ -370,15 +374,15 @@
     {
      "fecha": "2026-12-30",
      "tipo": "Reel",
-     "likes": 151618,
-     "comentarios": 241,
+     "likes": 158644,
+     "comentarios": 249,
      "texto": "Tu ex no puede 😎 😂\n.\n.\n#julioiero #marketing #ventas #vendermas",
      "enlace": "https://www.instagram.com/reel/DhlhJo0J_F5/"
     },
     {
      "fecha": "2026-12-23",
      "tipo": "Carrusel",
-     "likes": 2287,
+     "likes": 2303,
      "comentarios": 37,
      "texto": "Cuánto tiempo te está llevando facturar $1,000 doláres?\n\n.\n.\n..\n.\n.#mentalidad #ReflexionesDiarias #luisitocomunica #julioiero",
      "enlace": "https://www.instagram.com/p/DhRS7FzDSqf/"
@@ -386,7 +390,7 @@
     {
      "fecha": "2026-12-26",
      "tipo": "Reel",
-     "likes": 1418,
+     "likes": 1475,
      "comentarios": 9,
      "texto": "🥵 novato vs experto ¿ a cuál se parece más tu equipo de ventas?\n.\n#ventas #julioiero #marketing",
      "enlace": "https://www.instagram.com/reel/DhbAh2PKBPD/"
@@ -394,7 +398,7 @@
     {
      "fecha": "2026-12-26",
      "tipo": "Imagen",
-     "likes": 1342,
+     "likes": 1385,
      "comentarios": 8,
      "texto": "Muchas felicitaciones vienen de los que más amamos...\n\n.\n.\n.\n #crecimiento #mentalidad #ReflexionesDiarias #julioiero",
      "enlace": "https://www.instagram.com/p/DhbPb3gDbNv/"
@@ -402,8 +406,8 @@
     {
      "fecha": "2026-12-22",
      "tipo": "Reel",
-     "likes": 1264,
-     "comentarios": 11,
+     "likes": 1271,
+     "comentarios": 12,
      "texto": "ALM jaja que buena historía 🥹😛 ¿Qué prefieres? 🦦\n.\n.\n.\n#ventas #julioiero #marketing #vendermás",
      "enlace": "https://www.instagram.com/reel/DhRFcawKIq2/"
     }
@@ -676,6 +680,10 @@
     {
      "fecha": "2027-01-01",
      "seguidores": 490305
+    },
+    {
+     "fecha": "2027-01-02",
+     "seguidores": 490383
     }
    ]
   }
