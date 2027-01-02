@@ -1,12 +1,12 @@
 {
- "generado": "2027-01-01T06:00:45.829Z",
+ "generado": "2027-01-02T06:00:26.781Z",
  "resumen_semana": {
   "publicaciones": 2,
   "nuevos_por_pieza": [
    {
     "enlace": "https://www.instagram.com/p/Dhlds9pjYvB/",
     "compartidos_mas_guardados": 0,
-    "alcance": 10
+    "alcance": 13
    },
    {
     "enlace": "https://www.instagram.com/p/DhbKhLvjfcq/",
@@ -32,14 +32,14 @@
    "formato": "CAROUSEL_ALBUM",
    "enlace": "https://www.instagram.com/p/Dhlds9pjYvB/",
    "texto": "Inteligencia artificial en negocios reales: lo que ya hace por nuestros clientes en 2026.\n\nMás de 20 chatbots y agentes ",
-   "likes": 0,
+   "likes": 1,
    "comentarios": 0,
    "metricas": {
-    "reach": 10,
-    "views": 27,
+    "reach": 13,
+    "views": 37,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 0
+    "total_interactions": 1
    }
   },
   {
@@ -174,7 +174,7 @@
    "likes": 3,
    "comentarios": 0,
    "metricas": {
-    "reach": 18,
+    "reach": 19,
     "views": 35,
     "saved": 0,
     "shares": 0,
@@ -194,14 +194,14 @@
    "likes": 1,
    "comentarios": 0,
    "metricas": {
-    "reach": 29,
-    "views": 45,
+    "reach": 30,
+    "views": 46,
     "saved": 0,
     "shares": 0,
     "comments": 0,
     "likes": 1,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 4948
+    "ig_reels_avg_watch_time": 4836
    }
   },
   {
@@ -214,8 +214,8 @@
    "likes": 0,
    "comentarios": 0,
    "metricas": {
-    "reach": 11,
-    "views": 47,
+    "reach": 12,
+    "views": 48,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
@@ -538,8 +538,8 @@
    "likes": 4,
    "comentarios": 0,
    "metricas": {
-    "reach": 22,
-    "views": 50,
+    "reach": 23,
+    "views": 52,
     "saved": 0,
     "shares": 0,
     "total_interactions": 4
@@ -555,14 +555,14 @@
    "likes": 4,
    "comentarios": 0,
    "metricas": {
-    "reach": 40,
-    "views": 52,
+    "reach": 41,
+    "views": 53,
     "saved": 0,
     "shares": 0,
     "comments": 0,
     "likes": 4,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 5729
+    "ig_reels_avg_watch_time": 5956
    }
   },
   {
@@ -780,26 +780,15 @@
    "likes": 6,
    "comentarios": 0,
    "metricas": {
-    "reach": 227,
-    "views": 390,
+    "reach": 228,
+    "views": 391,
     "saved": 1,
     "shares": 1,
     "total_interactions": 8
    }
   }
  ],
- "instagram_historias_activas": [
-  {
-   "fecha": "2026-12-31T13:30:42+0000",
-   "metricas": {
-    "reach": 18,
-    "views": 23,
-    "replies": 0,
-    "navigation": 18,
-    "shares": 0
-   }
-  }
- ],
+ "instagram_historias_activas": [],
  "instagram_cuenta_28d": {
   "data": [
    {
@@ -809,7 +798,7 @@
     "title": "Cuentas alcanzadas",
     "description": "Número de cuentas únicas que han visto tu contenido al menos una vez, incluidos los anuncios. El contenido incluye publicaciones, historias, reels, vídeos y vídeos en directo. El alcance es diferente de las impresiones, ya que estas pueden incluir varias visualizaciones del contenido por parte de las mismas cuentas. Esta métrica es una estimación y está en desarrollo.",
     "total_value": {
-     "value": 47
+     "value": 45
     }
    },
    {
@@ -819,7 +808,7 @@
     "title": "Visualizaciones",
     "description": "Número de veces que se ha reproducido o mostrado tu contenido, que incluye reels, publicaciones e historias.",
     "total_value": {
-     "value": 665
+     "value": 656
     }
    },
    {
@@ -839,7 +828,7 @@
     "title": "Interacciones con el contenido",
     "description": "Número total de interacciones con tus publicaciones, historias, reels, vídeos y vídeos en directo, incluidas las interacciones con el contenido promocionado.",
     "total_value": {
-     "value": 10
+     "value": 11
     }
    },
    {
@@ -859,7 +848,7 @@
     "title": "Toques en el enlace al sitio web",
     "description": "Número de veces que se ha tocado el enlace a tu sitio web.",
     "total_value": {
-     "value": 1
+     "value": 3
     }
    }
   ]
